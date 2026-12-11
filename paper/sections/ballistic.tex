@@ -3,19 +3,20 @@
 
 One mechanism is outside the fluid model by construction. In the clean
 limit the ballistic funnel of Sec.~\ref{sec:dc} has a curvature
-$G_{2}=3.8$~mA/V$^{2}$; if it responded instantaneously, a cosine drive of
+$g_{2}=3.8$~mA/V$^{2}$; if it responded instantaneously, a cosine drive of
 $0.1$~V across the device would rectify $18\ \mu$A, which is $0.87\AW$ of
-the available power of a $75\ \Omega$ source, two to ten times the plasmonic
+the available power of a $75\ \Omega$ source, three to sixteen times the plasmonic
 figures. Whether it does respond is a transit-time question. It has been
 asked before of a diode of about $100\nm$, with a time-dependent particle
 simulation that found rectification into the terahertz range and none
-above about $5\THz$~\cite{stearns2020high}; we ask it of the device with
-the documented dc asymmetry, then of its length, and for the shortest
-device we compute the field as well.
+above about $5\THz$~\cite{stearns2020high}; we ask it of device D, the
+funnel with the documented dc asymmetry, then ask how the answer scales
+with the length of the device, and for a funnel $0.55\um$ long we compute
+the field as well.
 
 The imposed potential is made time dependent, $U(x,t)=-eV_{a}\cos(\omega
 t)\,g(x)$, and the flights integrate $\hbar\dot{\bm{k}}=-\nabla U$ without
-the energy conservation that holds only in a static landscape. Two profiles
+imposing the conservation of energy, which holds only in a static landscape. Two profiles
 $g$ bracket the electrostatics, which the model does not compute: the
 uniform ramp over the $6\um$ device used at dc, and a drop of length
 $\ell_{F}$ centred on the neck, with $\ell_{F}=175$, $500$ and $1600\nm$
@@ -28,18 +29,14 @@ equilibrium distribution $N(E)f(E-\EF)$ at uniformly distributed phases, and
 \label{eq:twosided}
 \end{equation}
 with $\Phi=\int dE\,N(E)f(E-\EF)$ and the averages taken over injection
-phase; $(ge/h)\Phi$ is $1.43$~mA
-for the $2\um$ contacts. The first harmonic of the drain current, from the
-arrival phases, gives the transport admittance and hence the mismatch to
-the antenna. Six further tests validate the estimator: it reproduces the
-bias-window current in a static field, it gives zero at zero bias, zero for
-the straight control at every frequency, and at $300$~MHz it reproduces the
-rectified current and the admittance computed from the static curve
+phase; $(ge/h)\Phi$ is $1.59$~mA
+for the $2\um$ contacts at $300$~K. The first harmonic of the drain current
+gives the transport admittance and hence the mismatch to
+the antenna. Six further tests validate the estimator
 (Supplemental Material). The results are reported as the transfer
-$S_{B}(f)=\Idc(f)/\Idc(0)$, with $\Idc(0)$ the quasi-static value for the
+$\Idc(f)/\Idc(0)$, with $\Idc(0)$ the quasi-static value for the
 same field profile, and as responsivity in two forms. $\RI$ is the current
-of one device per available power of the $75\ \Omega$ source, with the
-mismatch taken from the first-harmonic admittance. The ballistic devices
+of one device per available power of the $75\ \Omega$ source. The ballistic devices
 have resistances of $0.6$ to $4$~k$\Omega$, far from the antenna, so we
 also give the current per watt absorbed at the static conductance $G$,
 \begin{equation}
@@ -48,12 +45,11 @@ R_{\mathrm{abs}}=\frac{2\,\Idc}{V_{a}^{2}G},
 \end{equation}
 which is what $N=1/(\Rant G)$ devices in parallel would give on a matched
 antenna if their impedance did not change with frequency. The plasmonic
-funnel of Sec.~\ref{sec:plasmonic} absorbs $87$ to $100\%$ of the available
+funnel of Sec.~\ref{sec:plasmonic} absorbs nearly all of the available
 power above $0.1\THz$, so its $\RI$ is to be compared with
-$R_{\mathrm{abs}}$. We do not normalise by the power that the model itself
-absorbs at the drive frequency: with an imposed field and no displacement
-current its conduction admittance falls, vanishes and changes sign with
-frequency, and a responsivity so defined diverges where it does. For
+$R_{\mathrm{abs}}$. With an imposed field and no displacement current the
+power that the model itself absorbs at the drive frequency passes through
+zero and changes sign as the frequency varies, and we do not normalise by it. For
 the one device whose field is computed (Sec.~\ref{sec:pic}) the absorbed
 power is a result, and $R_{\mathrm{abs}}$ there is the rectified current
 over it.
@@ -69,19 +65,20 @@ reason is in the distribution of flight times
 electrons into directions nearly perpendicular to the axis, and these drift
 back to the source contact, bouncing between the walls of the lead, over
 tens of picoseconds: $5\%$ of the source-injected electrons fly longer than
-$20$~ps and $0.9\%$ longer than $50$~ps. In a field that fills the leads,
-this slow population is displaced in energy between wall collisions once
-the period approaches its lifetime, and the transmission in both directions
-changes. The response time of a ballistic device is set by its slowest
+$20$~ps and $0.9\%$ longer than $50$~ps. A field that fills the leads
+acts on these electrons for their whole stay. Once the period of the
+drive is no longer long compared with that stay they do not follow the
+field quasi-statically, and their contribution to the rectified current
+is lost. The response time of a ballistic device is set by its slowest
 population, not by its mean transit, and a converging taper manufactures
 slow electrons. The second step is the transit roll-off of the direct
 electrons: the transfer is $0.41$ at $100\GHz$, crosses zero at $300\GHz$,
 where $\sin(\pi f\tau_{\mathrm{tr}})$ vanishes for
-$\tau_{\mathrm{tr}}=3.6$~ps, and is $0.05\pm0.04$ at $1\THz$, i.e.
-$0.05\AW$. At a mean free path of $700\nm$ the quasi-static responsivity is
+$\tau_{\mathrm{tr}}=3.6$~ps, and is $0.05\pm0.04$ at $1\THz$, which
+corresponds to $0.05\pm0.04\AW$. At a mean free path of $700\nm$ the quasi-static responsivity is
 only $0.15\AW$ to begin with; it is $0.04\AW$ at $30\GHz$ and zero at
-$1\THz$. With the field
-model in which the dc asymmetry was established, the $6\um$ funnel is not
+$1\THz$. In a uniform field, the assumption that gives this device its
+large computed dc asymmetry, the $6\um$ funnel is not
 a terahertz rectifier.
 
 \subsection{Field confined to the neck}
@@ -95,19 +92,16 @@ changes the dynamics [Fig.~\ref{fig:ballistic-thz}(a) and
 \ref{fig:ballistic-thz}(b)]. For $\ell_{F}=500\nm$ the transfer is
 $1.02\pm0.04$ up to $3\GHz$, since the slow electrons in the lead no
 longer see a field, then falls to $0.54$ at $100\GHz$, and is $0.64$ at
-$300\GHz$ and $0.38\pm0.04$ at $1\THz$. The decline between $10$ and
-$100\GHz$ is not what the $0.5$~ps crossing of the field region would
-suggest; the transfer is set by the whole flight between the contacts. At
+$300\GHz$ and $0.38\pm0.04$ at $1\THz$. At
 $1\THz$ the transfer is $0.51$ for a drop of one neck width, $0.38$ for
-$500\nm$ and zero for $1600\nm$. The corresponding responsivities of one device are
-$0.45\pm0.04$ and $0.37\pm0.04\AW$, as much as the Dyakonov-Shur response
-of the plasmonic funnel at $100$~K; per absorbed watt the $500\nm$ drop
-gives $0.72\pm0.07\AW$, about twice that. The
+$500\nm$ and zero for $1600\nm$. The responsivities of one device for the first two are
+$0.45\pm0.04$ and $0.37\pm0.04\AW$; per absorbed
+watt the $500\nm$ drop gives $0.72\pm0.07\AW$. The
 amplitude dependence is that of the dc curve: at $300\GHz$ the rectified
 current follows $V_{a}^{2}$ to $0.1$~V and is $0.40$ and $0.24$ of the
 square law at $0.2$ and $0.3$~V.
 
-Two further cases show that the terahertz response of the confined field is
+The terahertz response of the confined field is
 not simply the static asymmetry carried up in frequency. At $\lambda=700\nm$
 the static asymmetry of the confined-field models is reversed ($A=0.94$ to
 $0.97$), the rectified current passes through zero between $30$ and
@@ -115,18 +109,21 @@ $100\GHz$, and it returns with the sign of the clean funnel, $0.20\AW$ at
 $300\GHz$ and $0.24\AW$ at $1\THz$ ($0.66$ and $0.75\AW$ per absorbed
 watt). With half-diffuse walls ($p=0.5$) in the
 clean limit the static asymmetry of the $500\nm$ drop is $1.01$, and the
-responsivity at $1\THz$ is nevertheless $0.45\pm0.04\AW$ ($0.31\AW$ for the
-neck-width drop). There is, then, a transit-time rectification of the
-funnel with a neck-confined field that is robust against edge roughness
-and bulk scattering, of $0.2$ to $0.45\AW$ for one device. It does not
-depend on the treatment of the few electrons that reach the Dirac point:
-replacing their removal by a classical turning point changes no result by
-more than one standard error. It does depend on the confinement of the
-field, which this model assumes and cannot test: at $1\THz$ and
+responsivity at $1\THz$ is nevertheless $0.45\pm0.04\AW$. In this
+imposed-field model the transit-time rectification of a neck-confined
+field thus survives half-diffuse walls and bulk scattering; for the walls
+of a short funnel the computed field of Sec.~\ref{sec:pic} will give the
+opposite answer. The result depends on the confinement of the
+field, which this model assumes: at $1\THz$ and
 $\lambda=700\nm$ the $6\um$ device gives $0.00\pm0.04\AW$ per absorbed
 watt with the uniform field and $0.75\pm0.05\AW$ with the $500\nm$ drop.
-For this device the terahertz response is decided by electrostatics that
-the model does not contain.
+The static field computed for this device in Sec.~\ref{sec:dc} is nearer
+the second case than the first: $55\%$ of the bias falls on the $500\nm$
+at the neck and a quarter along the two leads. Its response at $1\THz$
+with a computed field was not calculated, and the field under an ac drive
+need not have the static profile. Which of the two figures applies to
+the $6\um$ device is therefore open, and the statements below about its
+length are statements about a field spread over the device.
 
 \begin{figure*}
 \includegraphics[width=\textwidth]{\figpath/fig7_ballistic_thz.pdf}
@@ -149,10 +146,7 @@ model has no length of its own (Sec.~\ref{sec:model-ballistic}): a copy of
 the device at half scale has half the current at every bias, and under a
 drive at twice the frequency it has half the rectified current. Both
 statements were tested, as was the equivalence with scattering at fixed
-$\lambda/L$: the static current of device D at $0.1$~V and twice that of its
-half-scale copy are $188.0$ and $188.6\ \mu$A, and the rectified current
-at $10\GHz$ and twice that of the copy at $20\GHz$ are $11.9\pm0.4$ and
-$12.1\pm0.5\ \mu$A. The
+$\lambda/L$ (Supplemental Material). The
 frequency response of a given shape is therefore a function of the reduced
 frequency $fL/\vF$, and the question whether a ballistic funnel rectifies
 at $1\THz$ becomes the question how long it is.
@@ -162,17 +156,19 @@ $6\um$ funnel (G0), its half-scale copy (G1), the same taper and neck with
 the leads cut to $250\nm$ (G2), a $0.55\um$ funnel with a $100\nm$ neck
 (G3), and a $0.50\um$ funnel with the shoulder and neck of the diode
 measured at $28\THz$ in Ref.~\cite{zhu2013graphene}, for which we assume a
-45 degree taper (G4). Mirror-symmetric versions of G2 to G4 serve as
-controls; at $0.1$, $1$ and $10\THz$ and for both field profiles all 22
+45 degree taper (G4). Mirror-symmetric versions of G1 to G4 serve as
+controls; at $0.1$, $1$ and $10\THz$ (G1 at the first two only) and for
+both field profiles all 22
 control points are zero within $2.1$ standard errors. The confined drop is
-one neck width long in every device.
+one neck width long in G1 to G4; for G0 it is the $500\nm$ drop of the
+previous subsection.
 
 With a uniform field and no scattering the five transfer functions fall on
 one curve [Fig.~\ref{fig:length}(b)]: above $fL/\vF=0.2$ they agree within
 about $0.2$, the response is half its quasi-static value near
 $fL/\vF=0.4$, and it is zero from about $1.7$ on; for device D it remains
 zero within $0.04$ out to $fL/\vF=30$. The frequency of half response is
-thus $0.4\,\vF/L$: $60\GHz$ for the $6\um$ device and $0.7\THz$ for the
+thus $0.4\,\vF/L$: $67\GHz$ for the $6\um$ device and $0.7\THz$ for the
 $0.55\um$ one, and the response is gone at $280\GHz$ and at $3\THz$. The
 same scaling with the size of the scatterer over the Fermi velocity was
 found for the ratchet current of Dirac electrons on asymmetric
@@ -180,8 +176,8 @@ antidots~\cite{ermann2011relativistic}. Below $fL/\vF=0.2$ the curves
 differ, and the difference identifies the gigahertz step of the $6\um$
 device. Devices G0 and G1, with leads as long as the taper, share a
 plateau at $0.67$ between $fL/\vF=0.03$ and $0.3$; G2 and G3, with short
-leads, are still at $0.94$ and $0.90$ at $0.06$, and G4 lies between. The slow population
-belongs to the leads, as inferred above from the flight times. Scattering
+leads, are still at $0.94$ and $0.90$ at $0.06$, and G4 lies between: the slow population
+belongs to the leads. Scattering
 lowers the cut-off when the device is longer than the mean free path and
 not otherwise: for G3 at $\lambda=700\nm$ ($\lambda/L=1.3$) the transfer
 is that of the clean device, $0.76$ and $0.32$ at $0.3$ and $1\THz$,
@@ -189,6 +185,23 @@ while for G2 ($\lambda/L=0.34$) it is $0.41$ against $0.75$ at
 $fL/\vF=0.2$. A cut-off near the Drude damping rate, as reported for the
 simulated diode of Ref.~\cite{stearns2020high}, and a cut-off at the
 flight time are the two limits of the same behaviour.
+
+\begin{figure*}
+\includegraphics[width=\textwidth]{\figpath/fig10_ballistic_length.pdf}
+\caption{Length scaling of the ballistic response at an ac amplitude of
+$0.1$~V. (a) The five funnels of Table~\ref{tab:short} to scale, and the
+two short ones enlarged. (b) Rectified current relative to its
+quasi-static value against the reduced frequency, for a uniform field and
+no scattering; the band marks the fall from half response to zero. (c)
+Responsivity of the $0.55\um$ funnel G3 at $\lambda=700\nm$: per absorbed
+watt, Eq.~\eqref{eq:rabs} (thick), and for one device on a $75\ \Omega$
+antenna (thin, open symbols). (d) Responsivity per absorbed watt at
+$1\THz$ against device length for the two field profiles. The blue band in
+(c) and (d) is the range of the plasmonic funnel of
+Sec.~\ref{sec:plasmonic}, $0.05$ to $0.26\AW$. Error bars are one standard
+error.}
+\label{fig:length}
+\end{figure*}
 
 \begin{table*}
 \caption{Funnels used for the length scaling. Shoulder width, neck width
@@ -198,7 +211,9 @@ no scattering and for mean free paths of $700$ and $100\nm$; $R$ is the
 resistance at $\lambda=700\nm$ and $N=1/(\Rant G)$ the number of devices in
 parallel that matches $75\ \Omega$. G4 has the shoulder and neck of the
 diode of Ref.~\cite{zhu2013graphene} with an assumed 45 degree taper; the
-others have the 30 degree taper of device D.}
+others have the 30 degree taper of device D. The runs for G0 are
+independent of those of Sec.~\ref{sec:dc}, which gave $1.62\pm0.02$ and
+$1.09\pm0.01$.}
 \label{tab:short}
 \begin{ruledtabular}
 \begin{tabular}{llcccccccc}
@@ -234,19 +249,21 @@ the $6\um$ device. The two profiles, which differed by the whole effect at
 $6\um$, agree within the statistical error [Fig.~\ref{fig:length}(d)]. And
 the result holds at the mean free path of encapsulated graphene at room
 temperature, not only in the clean limit, in which the same device gives
-$0.95\pm0.05$ and $0.83\pm0.06\AW$. Taken at face value this is two to
-three times the response of the plasmonic funnel at $100$~K and eight
-times its $0.09\AW$ at $300$~K.
+$0.95\pm0.05$ and $0.83\pm0.06\AW$. Taken at face value this is about
+three times the response of the plasmonic funnel at $100$~K and thirteen
+times its $0.05\AW$ at $300$~K.
 
 In the same model the edges and scattering cost a factor of up to five.
 With half-diffuse walls ($p=0.5$) the figures at $1\THz$ and
 $\lambda=700\nm$ are $0.42\AW$ (uniform) and $0.14\AW$ (confined); with a
-mean free path of $100\nm$, which is also a rough bound for the effect of
-electron-electron collisions at $300$~K, they are $0.22\pm0.04$ and
-$0.42\pm0.04\AW$. With the confined drop the static asymmetry of G3 falls
-below one when scattering is strong ($A=0.81$ at $100\nm$, $0.90$ with
-half-diffuse walls at $700\nm$), while at $1\THz$ the current has the sign
-of the clean funnel in every case, as for the $6\um$ device. The measured
+mean free path of $100\nm$ they are $0.22\pm0.04$ and
+$0.42\pm0.04\AW$. We also take the case of the $100\nm$ mean free path
+as an indication of what
+electron-electron collisions do at $300$~K, where their mean free path
+is of that length. It is not a bound: such collisions randomise the
+direction of an electron while conserving the momentum of the gas,
+which a momentum-relaxing path does not, and they were not simulated.
+The measured
 devices bear the dependence on the mean free path out in order of
 magnitude: the diode of Ref.~\cite{zhu2013graphene}, with a measured mean
 free path of about $45\nm$, had a zero-bias dc responsivity of $0.12\AW$,
@@ -258,23 +275,29 @@ referred to the beam power, against hundreds of V/W for encapsulated
 ballistic rectifiers~\cite{auton2017terahertz}. The amplitude dependence
 is a square law with a low ceiling: with the uniform field the rectified
 current of G3 follows $V_{a}^{2}$ up to $0.1$~V and is $0.80$ and $0.57$ of
-the law at $0.2$ and $0.3$~V, and with the confined drop it is already
-$19\%$ below the law at $0.1$~V. The scale is the Fermi energy,
-$\EF/e=0.14$~V, a tenth of the gate overdrive that limits the plasmonic
-element.
+the law at $0.2$ and $0.3$~V. The scale is the Fermi energy,
+$\EF/e=0.14$~V, a tenth of the gate overdrive.
 
 Above $1\THz$ the two field profiles separate again. With the uniform field
 the response of G3 and G4 is zero at $3\THz$, as the scaling requires. With
 the drop confined to the neck it is $0.85\pm0.03$ and $1.03\pm0.03\AW$ at
-$3\THz$ and has fallen by an order of magnitude at $10\THz$, to
-$0.05\pm0.03$ and $0.09\pm0.03\AW$ at $\lambda=700\nm$ ($0.23\pm0.04\AW$
-for G4 at $100\nm$); at $30\THz$ no device, profile or mean free path gives
+$3\THz$ and has fallen by an order of magnitude at $10\THz$; at $30\THz$ no device, profile or mean free path gives
 a current distinguishable from zero. The response at $28\THz$ measured
-for a diode of the size of G4~\cite{zhu2013graphene} is not reproduced. At
-that frequency the photon energy, $116$~meV, is close to the Fermi energy
-and a classical trajectory in a classical field is not an adequate
-description; interband absorption, which the model lacks, is the natural
-candidate for what was measured.
+for a diode of the size of G4~\cite{zhu2013graphene} is not reproduced.
+Three things separate that measurement from the model. With a mean free
+path of about $45\nm$ the measured diode was diffusive. At $28\THz$ the
+photon energy, $116$~meV, is close to the Fermi energy, and a classical
+trajectory in a classical field is not an adequate description. And the
+model contains neither interband absorption nor the heating of the
+electrons by the radiation. Without bias, the photocurrent of graphene
+with metal contacts on SiO$_2$ at wavelengths of $6$ to $10\um$ has been
+explained by the thermoelectric effect, with heat from absorption in the
+substrate as well as in the graphene~\cite{badioli2014phonon}, and in a
+graphene constriction $100\nm$ wide the Seebeck coefficient has been
+found to differ from that of the sheet by orders of
+magnitude~\cite{harzheim2018geometrically}. A thermoelectric origin of
+the measured current therefore cannot be excluded; we have not modelled
+it.
 
 The agreement of the two profiles in Eq.~\eqref{eq:imposed} suggests that
 for a device this short the field does not matter. The next subsection
@@ -287,7 +310,7 @@ We take the $0.55\um$ funnel G3 into the model of
 Sec.~\ref{sec:model-pic}, in which the potential follows from the charge
 of the electrons, a gate and metal contacts. The operating point is that
 of Eq.~\eqref{eq:imposed}: $\lambda=700\nm$, $1\THz$, an amplitude of
-$0.1$~V between the contacts, the drive that leaves only the shape, and
+$0.1$~V between the contacts, the shape-only drive, and
 the gate at $300\nm$. The funnel rectifies $0.429\pm0.012\ \mu$A of an
 absorbed $3.44\ \mu$W,
 \begin{equation}
@@ -303,14 +326,52 @@ errors are statistical, from seven and six runs. Changes of the grid, the
 time step, the particle number and the length of the contacts move the
 current between $0.38$ and $0.49\ \mu$A, and the mirror-symmetric version
 of the device, which must give zero under this drive, gives currents of up
-to $0.06\ \mu$A in single runs at $0.3$ and $1\THz$ (the mean of six runs
-from $0.3$ to $3\THz$ is $0.01\pm0.02\ \mu$A); we take $0.05\ \mu$A as the
-floor of the method and quote $0.12\pm0.015\AW$. The computed field leaves a sixth of
-what either imposed field gave.
+to $0.06\ \mu$A in single runs at $0.3$ and $1\THz$ (Supplemental
+Material); we take
+$0.05\ \mu$A as the floor of the method at $1\THz$ and quote
+$0.12\pm0.015\AW$. The computed field leaves between a fifth and a
+sixth of what either imposed field gave, and between a sixth and a
+seventh when both are expressed in the definition of
+Eq.~\eqref{eq:rabs}.
+
+\begin{figure*}
+\includegraphics[width=\textwidth]{\figpath/fig11_selfconsistent.pdf}
+\caption{The $0.55\um$ funnel G3 with the field computed; $\lambda=700\nm$
+and an amplitude of $0.1$~V except in (f). (a) Static potential energy at
+a bias of $0.1$~V with the gate at $300\nm$, in units of the bias;
+contours every $0.1$; the dotted rectangles are the contact strips. (b)
+The same along the axis for the two gate distances, against the two
+imposed profiles of Sec.~\ref{sec:short}; colours and line styles as in
+(c). (c) Rectified current against
+frequency under the shape-only drive, for the imposed
+fields and for the computed field with the gate at $300\nm$ (full
+symbols) and $30\nm$ (open symbols); points within two standard errors of
+zero are not drawn. (d), (e) Shape against circuit for the two gate
+distances: the funnel under the shape-only drive, a straight strip of the
+same length with its drain tied to the gate, the funnel with its drain
+tied to the gate, and the mirror-symmetric funnel under the shape-only
+drive, which must give zero. (f) Responsivity at $1\THz$ for no
+scattering, mean free paths of $700$ and $100\nm$, and half-diffuse
+walls: per absorbed watt for the computed field (diamonds, full and open
+as in (c)), and by Eq.~\eqref{eq:rabs} for the imposed fields (circles:
+uniform; squares: drop at the neck). For the imposed fields the
+conductance in Eq.~\eqref{eq:rabs} is here taken from the currents at
+$\pm0.1$~V, which places these points up to $5\%$ above the values in
+the text. The band is the range of the
+plasmonic funnel. (g) Responsivity per absorbed watt at $1\THz$ for the
+computed field against the specularity of a head-on hit at the Fermi wave
+vector: walls of one specularity $p$ for all angles (grey circles) and
+rough walls that follow Eq.~\eqref{eq:rough} (black diamonds); full
+symbols and solid lines for the gate at $300\nm$, open symbols and dashed
+lines for $30\nm$. The bar marks the range measured for etched
+edges~\cite{taychatanapat2013electrically,masubuchi2012boundary,barnard2017absorptive,berdyugin2020minibands}. Error bars are one
+standard error.}
+\label{fig:pic}
+\end{figure*}
 
 The loss is already present at dc. The static asymmetry at $0.1$~V is
 $1.053$ under both gates, against $1.56$ and $1.13$ for the two imposed
-profiles, while the conductance, $0.86$~mS, is that of the uniform-field
+profiles, while the low-bias conductance, $0.86$~mS, is that of the uniform-field
 model: only the even part of the current-voltage curve has changed.
 Figure~\ref{fig:pic}(a) and \ref{fig:pic}(b) show why. About $61\%$ of the
 bias drops within $90\nm$ of the neck, centred on it; $14\%$ along the
@@ -331,18 +392,21 @@ to a ninth of its height [Fig.~\ref{fig:pic}(c)]. At $0.1\THz$ the
 rectified current is $1.04\pm0.01\ \mu$A, the quasi-static value of the
 computed static curve; it is $0.94$, $0.71$, $0.43$ and $0.15\ \mu$A at
 $0.3$, $0.6$, $1$ and $1.8\THz$, half at $0.9\THz$ or $fL/\vF=0.5$. The
-transit roll-off of Sec.~\ref{sec:length} thus survives the computation
-of the field. The agreement of the two imposed profiles at $1\THz$ does
+transit roll-off of the rectified current thus survives the computation
+of the field, for a device whose contacts lie $100\nm$ from the taper, so
+that the length between the contacts and the length of the region that
+carries the field cannot be told apart. The agreement of the two imposed profiles at $1\THz$ does
 not: it was the crossing of a curve that falls with frequency and one
-that rises, and no sign of insensitivity to the field. Above $1\THz$ the
+that rises. Above $1\THz$ the
 gate matters. Under the $300\nm$ gate the absorbed power falls steadily,
 to $0.8\ \mu$W at $3\THz$, with $0.19\pm0.02\ \mu$A rectified there and
-nothing at $6\THz$. Under the $30\nm$ gate the device is a plasmonic
+nothing at $6\THz$, so that the response per absorbed watt
+does not follow the current: it is $0.08\pm0.01\AW$ at $1.8\THz$ and
+$0.24\pm0.03\AW$ at $3\THz$, twice its value at $1\THz$. Under the $30\nm$ gate the device is a plasmonic
 cavity between two contacts that hold the potential, with a half-wave
-resonance near $3.6\THz$ and a full-wave one near $7\THz$ for the plasma
-speed of $3.9\,\vF$; the antisymmetric shape-only drive couples to the
+resonance near $3.6\THz$ and a full-wave one near $7\THz$; the shape-only drive, which is antisymmetric in the contact voltages, couples to the
 second, the absorbed power rises to $10.7\ \mu$W at $6\THz$, and the
-rectified current stays at $0.35$ to $0.50\ \mu$A up to $3\THz$.
+rectified current stays at $0.35$ to $0.50\ \mu$A between $1$ and $3\THz$.
 
 With a gate in the model, shape and circuit can be compared in the
 ballistic gas as they were in the fluid [Figs.~\ref{fig:pic}(d) and
@@ -353,18 +417,20 @@ gate it is $0.13$, $0.34$ and $0.01\ \mu$A at $0.3$, $1$ and $3\THz$,
 against $0.94$, $0.43$ and $0.19\ \mu$A for the shape term: the shape is
 the larger at each frequency. Under the $30\nm$ gate the strip gives
 $0.67$, $1.15$ and $-1.77\ \mu$A against $0.89$, $0.48$ and $0.50\ \mu$A.
-At $1\THz$ the circuit term is then more than twice the shape term,
-$0.20\AW$ per absorbed watt against $0.13\AW$, and the funnel with its
+At $1\THz$ the circuit current is then more than twice the shape
+current, $1.15$ against $0.48\ \mu$A, or $0.20$ against $0.13\AW$ per
+absorbed watt, and the funnel with its
 drain tied to the gate, which has both, gives $1.01\ \mu$A, no more than
-the strip. At $3\THz$, near the half-wave resonance that this
-termination does excite, the funnel absorbs four times its
-low-frequency power and the strip's current is reversed; the run was
+the strip: the two terms do not add. At $0.3\THz$ the shape term is still
+the larger of the two. At $3\THz$, near the half-wave resonance that this
+termination does excite, the strip's current is reversed; the run was
 repeated with a longer settling time and did not change, and we have not
-looked for the cause. With the gate closer than the device is long,
-then, the gate connection rectifies more than the shape at $1\THz$ in
-the ballistic gas as well.
+looked for the cause. With the gate at a twentieth of the length of the
+device, then, the gate connection rectifies more than the shape at
+$1\THz$ in the ballistic gas as well; with the gate at half the length
+of the device the shape is the larger.
 
-How much of the shape term survives in a real device is again a matter of
+How much of the shape term survives in a real device is a matter of
 scattering and of the edges, and here the computed field changes the
 answer of the imposed one in both directions [Fig.~\ref{fig:pic}(f)].
 The mean free path matters little. Per absorbed watt at $1\THz$ the
@@ -375,33 +441,28 @@ Scattering does lower the static asymmetry, $1.09$, $1.05$ and $1.02$,
 and the quasi-static current, $2.1$, $1.1$ and $0.23\ \mu$A, but the
 current at $1\THz$ falls much less, $0.50$, $0.43$ and $0.22\ \mu$A: what
 a long mean free path adds to the static asymmetry is not available at
-$1\THz$, and at $100\nm$ the roll-off has moved above $1\THz$. The
+$1\THz$. The
 conductance halves at $100\nm$, so one device on the antenna does lose a
-factor of two, $\RI=0.012\AW$. The edges decide. With half-diffuse walls
-($p=0.5$, $\lambda=700\nm$) the static asymmetry is $1.005$ and the
-current at $1\THz$ is $-0.07\pm0.01\ \mu$A under the $300\nm$ gate and
-$-0.13\pm0.01\ \mu$A under the $30\nm$ gate, a sixth to a quarter of the
-specular current with the opposite sign; two independent runs agree, and
+factor of two, $\RI=0.012\AW$. The edges decide
+(Table~\ref{tab:edges}). With half-diffuse walls
+($p=0.5$) the static asymmetry is $1.005$ and the
+current at $1\THz$ is a sixth to a quarter of the specular current with
+the opposite sign; two independent runs agree, and
 the mirror-symmetric control with the same walls gives zero within the
 floor. The imposed fields had given $0.42$ and $0.14\AW$ for this case;
-the computed field gives at most $0.04\AW$ in magnitude. The shape
-rectification of the short funnel does not survive walls that scatter
-half of all electrons diffusely.
+the computed field gives at most $0.04\AW$ in magnitude. The forward
+shape rectification of the short funnel does not survive walls that
+scatter half of all electrons diffusely; what replaces it is a weaker
+current of the opposite sign, whose mechanism we have not identified.
 
-How specular the walls must be is shown in Fig.~\ref{fig:pic}(g). With
-one specularity for all angles, between $p=1$ and
-$p=0.5$ the current at $1\THz$ falls almost linearly, by $0.10$ to
-$0.12\ \mu$A for each tenth of the reflections that is made diffuse. It
-is $0.29\pm0.01$, $0.16\pm0.02$ and $0.10\pm0.02\ \mu$A at $p=0.9$,
-$0.8$ and $0.7$ under the $300\nm$ gate and $0.35\pm0.02$,
-$0.17\pm0.02$ and $0.08\pm0.01\ \mu$A under the $30\nm$ gate; the
-values at $p=0.7$ are no more than twice the floor. The absorbed power
-changes by $6\%$ over the scan, so the response per absorbed watt follows
-the current: $0.09$, $0.05$ and $0.03\AW$ under the $300\nm$ gate and
-$0.10$, $0.05$ and $0.02\AW$ under the $30\nm$ gate. One diffuse
-reflection in ten
-costs $30\%$ of the response, half is left at $p=0.84$, and the current
-passes through zero at $p=0.58$ and $0.63$ for the two gates, by linear
+How specular the walls must be is shown in Table~\ref{tab:edges} and
+Fig.~\ref{fig:pic}(g). With one specularity for all angles the current
+at $1\THz$ falls almost linearly between $p=1$ and $p=0.5$, by $0.10$ to
+$0.12\ \mu$A for each tenth of the reflections that is made diffuse; the
+absorbed power changes by $6\%$ over the scan, so the response per
+absorbed watt follows the current. One diffuse reflection in ten costs
+$30\%$ of the response, half is left at $p=0.84$, and the current passes
+through zero at $p=0.58$ and $0.63$ for the two gates, by linear
 interpolation.
 
 One specularity for all angles is not how a rough edge reflects, and for
@@ -409,92 +470,131 @@ this device the difference is large. The walls of the taper are inclined
 at $30^{\circ}$ to the axis, so that an electron travelling along the axis
 meets them at $60^{\circ}$ from the normal, where Eq.~\eqref{eq:rough}
 gives the fourth root of the head-on specularity. With walls that follow
-Eq.~\eqref{eq:rough} the current at $1\THz$ under the $300\nm$ gate is
-$0.34\pm0.02$, $0.31\pm0.02$, $0.21\pm0.02$, $0.14\pm0.01$,
-$0.04\pm0.02$ and $-0.10\pm0.02\ \mu$A for $p_{0}=0.81$, $0.74$, $0.49$,
-$0.36$, $0.21$ and $0.05$, that is, for $h=1.1$, $1.3$, $2.0$, $2.4$,
-$3.0$ and $4.1\nm$; under the $30\nm$ gate it is $0.37\pm0.02$,
-$0.38\pm0.01$, $0.20\pm0.02$, $0.14\pm0.01$, $-0.02\pm0.01$ and
-$-0.18\pm0.02\ \mu$A [Fig.~\ref{fig:pic}(g)]. Per absorbed watt the
-funnel gives $0.10\AW$ at $p_{0}=0.81$, $0.06\AW$ at $0.49$ and
-$0.04\AW$ at $0.36$. The response is half its specular value at
+Eq.~\eqref{eq:rough} the response is half its specular value at
 $p_{0}=0.50$ and $0.55$ for the two gates and passes through zero at
 $0.16$ and $0.23$, by linear interpolation, where one specularity for
-all angles required $0.84$ and about $0.6$. Placed on the scan of the
-single specularity, the five rough edges with a positive current under
-the $300\nm$ gate rectify like walls of $p=0.94$, $0.91$, $0.84$, $0.77$
-and $0.63$; Eq.~\eqref{eq:rough} at $60^{\circ}$ gives $0.95$, $0.93$,
-$0.84$, $0.78$ and $0.67$, and averaged over the cosine-law spread of
-hits of a gas at rest it gives $0.87$, $0.82$, $0.64$, $0.53$ and
-$0.39$. The oblique hits decide. The gas as a whole does not favour
+all angles required $0.84$ and about $0.6$. Per absorbed watt the
+funnel gives $0.10\AW$ at $p_{0}=0.81$, $0.06\AW$ at $0.49$ and
+$0.04\AW$ at $0.36$. Placed on the scan of the
+single specularity, the rough edges rectify like walls whose $p$ is that
+of Eq.~\eqref{eq:rough} at $60^{\circ}$, not its average over the
+cosine-law spread of hits of a gas at rest, which is $0.87$, $0.82$,
+$0.64$, $0.53$ and $0.39$ for the five edges with a positive current: the
+oblique hits decide. The gas as a whole does not favour
 them: counted over all electrons, the fraction of specular reflections
 is the same on the sloping walls as on the others to within $0.005$. We
 attribute the result to the driven part of the distribution, which
 carries the rectified current and moves along the axis; the simulation
 does not identify those electrons separately. At $p_{0}=0.05$ the
 current is reversed, as it is for half-diffuse walls of a single
-specularity.
+specularity, at two to nearly four times the floor and $0.24$ and
+$0.38$ of the specular current, or $0.03$ and $0.05\AW$ of the opposite
+sign. No rougher edge was computed.
+
+\begin{table}
+\caption{Rectified current of the $0.55\um$ funnel at $1\THz$ ($\mu$A)
+against the specularity of its walls, with the field computed
+($\lambda=700\nm$, $0.1$~V, shape-only drive), for the two gate
+distances. Upper part: one specularity $p$ for all angles. Lower part:
+rough walls that follow Eq.~\eqref{eq:rough}, labelled by the head-on
+specularity $p_{0}$ and the rms height $h$; $p_{\mathrm{eq}}$ is the
+single specularity that gives the same current under the $300\nm$ gate
+and $p(60^{\circ})$ the value of Eq.~\eqref{eq:rough} at the angle at
+which an electron on the axis meets the taper.}
+\label{tab:edges}
+\begin{ruledtabular}
+\begin{tabular}{cccccc}
+$p$ or $p_{0}$ & $h$ (nm) & $300\nm$ & $30\nm$ & $p_{\mathrm{eq}}$ & $p(60^{\circ})$ \\
+\hline
+1 & & $0.43\pm0.01$ & $0.48\pm0.01$ & & \\
+0.9 & & $0.29\pm0.01$ & $0.35\pm0.02$ & & \\
+0.8 & & $0.16\pm0.02$ & $0.17\pm0.02$ & & \\
+0.7 & & $0.10\pm0.02$ & $0.08\pm0.01$ & & \\
+0.5 & & $-0.07\pm0.01$ & $-0.13\pm0.01$ & & \\
+\hline
+0.81 & 1.1 & $0.34\pm0.02$ & $0.37\pm0.02$ & 0.94 & 0.95 \\
+0.74 & 1.3 & $0.31\pm0.02$ & $0.38\pm0.01$ & 0.91 & 0.93 \\
+0.49 & 2.0 & $0.21\pm0.02$ & $0.20\pm0.02$ & 0.84 & 0.84 \\
+0.36 & 2.4 & $0.14\pm0.01$ & $0.14\pm0.01$ & 0.77 & 0.78 \\
+0.21 & 3.0 & $0.04\pm0.02$ & $-0.02\pm0.01$ & 0.63 & 0.67 \\
+0.05 & 4.1 & $-0.10\pm0.02$ & $-0.18\pm0.02$ & & \\
+\end{tabular}
+\end{ruledtabular}
+\end{table}
 
 Measured specularities of etched graphene edges span this range.
-Transverse magnetic focusing, in which the ratio of the second focusing
-peak to the first measures the reflection of electrons that meet the
-edge near normal incidence, gives $0.2$ to $0.5$ for graphene on
-hexagonal boron nitride with edges etched in an oxygen
+Transverse magnetic focusing, which measures the reflection of electrons
+that meet the edge near normal incidence, gives $0.2$ to $0.5$ for
+graphene on hexagonal boron nitride with edges etched in an oxygen
 plasma~\cite{taychatanapat2013electrically}, and $0.8$ and $0.65$ at two
 carrier densities for an encapsulated twisted
 bilayer~\cite{berdyugin2020minibands}. Collimated focusing in an etched
-encapsulated device, fitted by ray tracing, gives fully diffuse
+encapsulated device gives fully diffuse
 reflection for electrons and two diffuse reflections in three for
 holes~\cite{barnard2017absorptive}, and the magnetoresistance of etched
 wires points to a specularity near zero~\cite{masubuchi2012boundary}.
 Read as head-on values, these place a funnel with etched edges anywhere
 between no shape rectification and four fifths of the specular
 response: an edge with $p_{0}$ of $0.5$ to $0.8$ keeps $0.06$ to
-$0.10\AW$, and an edge with $p_{0}$ of $0.2$ or less keeps nothing. The
-comparison has three weaknesses. Equation~\eqref{eq:rough} is the
-Kirchhoff result for a surface with Gaussian height statistics; it
-ignores the correlation length of the roughness and is least reliable
-towards grazing incidence~\cite{shao2017probing}, where it makes the
-edge most specular. No measurement on graphene that we know of resolves
-the angle of incidence, so the angle dependence is untested there. And
-the wire and collimator experiments do not select normal incidence, so
-that their low values imply edges at least as rough as a head-on reading
-of them suggests.
+$0.10\AW$, an edge with $p_{0}$ near $0.2$ keeps nothing, and a rougher
+one gives the weaker reversed current. The comparison is a rough one.
+The measured values are taken as reported, without rescaling to the
+Fermi wave vector of this device, and the upper end of the range comes
+from a twisted bilayer. Equation~\eqref{eq:rough} is the Kirchhoff
+result for a surface with Gaussian height statistics; it ignores the
+correlation length of the roughness and is least reliable towards
+grazing incidence~\cite{shao2017probing}, where it makes the edge most
+specular, and no measurement on graphene that we know of resolves the
+angle of incidence.
+
+\begin{figure*}
+\includegraphics[width=\textwidth]{\figpath/fig12_contacts.pdf}
+\caption{The $0.55\um$ funnel G3 between contacts that reflect, with the
+field computed; $\lambda=700\nm$, specular edges, an amplitude of
+$0.1$~V and the shape-only drive. (a) Rectified current
+at $1\THz$ against the transparency $T$ of the two contacts: one
+transparency for all angles (black diamonds) and the collimating contact
+of Eq.~\eqref{eq:collimate} (orange squares), placed at the transparency
+that gives a clean strip the same conductance; full symbols for the gate
+at $300\nm$, open symbols for $30\nm$. The upper axis is the contact
+resistance that a transfer-length measurement would report. The lines
+are a resistor in series with the funnel as it is between ideal contacts
+(solid: gate at $300\nm$; dashed: $30\nm$); the grey band is the floor of
+the method. (b) The same per absorbed watt. (c) Static potential energy
+on the axis at a bias of $0.1$~V, in units of the bias, with the gate at
+$300\nm$. Error bars are one standard error.}
+\label{fig:contacts}
+\end{figure*}
 
 The contacts are the remaining idealisation, and a quarter of the bias
 falls at them even when they are ideal. A contact that reflects might be
 expected to act as a resistor in series. For a contact of transparency
 $T$ that resistance is $(1-T)/T$ times the Sharvin resistance of the
-$500\nm$ lead, which leaves a share $s$ of the applied voltage on the
+$500\nm$ lead, which leaves a share $\beta$ of the applied voltage on the
 device, $0.90$, $0.75$ and $0.50$ for $T=0.75$, $0.5$ and $0.25$; a
-square-law rectifier behind it gives $s^{3}$ of its current, since the
-rectified current is divided by the series resistance as well, and
-$s^{2}$ of its response per absorbed watt. The funnel loses much less
-[Figs.~\ref{fig:contacts}(a) and \ref{fig:contacts}(b)]. With one
+square-law rectifier behind it gives $\beta^{3}$ of its current and
+$\beta^{2}$ of its response per absorbed watt. The funnel loses much less
+[Figs.~\ref{fig:contacts}(a) and \ref{fig:contacts}(b); the values are
+tabulated in the Supplemental Material]. With one
 transparency for all angles the current at $1\THz$ under the $300\nm$
 gate is $0.35\pm0.02$, $0.36\pm0.01$ and $0.27\pm0.01\ \mu$A at $T=0.75$,
 $0.5$ and $0.25$, against $0.43\ \mu$A between ideal contacts and $0.31$,
 $0.18$ and $0.06\ \mu$A for the series resistor. The absorbed power
-falls in the same proportion, from $3.4$ to $2.2\ \mu$W, so the response
+falls in the same proportion, so the response
 per absorbed watt does not change: $0.107\pm0.005$, $0.125\pm0.005$ and
 $0.120\pm0.003\AW$. Under the $30\nm$ gate it is $0.123\pm0.004$,
 $0.115\pm0.004$ and $0.071\pm0.005\AW$, where the series resistor would
-leave $0.108$, $0.075$ and $0.034\AW$. The values at $T=0.5$ and $0.25$
-are means of two or three runs with different seeds, settling times or
-particle numbers (Supplemental Material), which agree within $0.4$
-standard errors; the mirror-symmetric funnel between contacts of $T=0.25$ gives
-$0.01\pm0.01$ and $-0.03\pm0.02\ \mu$A. One device on the antenna loses
+leave $0.108$, $0.075$ and $0.034\AW$. One device on the antenna loses
 more, because its conductance falls: $\RI$ is $0.019$, $0.020$ and
-$0.015\AW$ under the $300\nm$ gate.
-
-The static curve shows the same departure from a series connection
-[Fig.~\ref{fig:contacts}(c)]. At $T=0.5$ and $0.25$ the two contact
-planes take $43$ to $44\%$ and $61$ to $63\%$ of the bias, close to the
-$43\%$ and $62\%$ of the series picture, yet the conductance is $0.70$
+$0.015\AW$ under the $300\nm$ gate. The static runs show the same
+departure from a series connection: at
+$T=0.5$ and $0.25$ the conductance is $0.70$
 and $0.44$ of its value between ideal contacts where the series picture
 gives $0.75$ and $0.51$, and the asymmetry is $1.065$ and $1.057$,
 above the $1.053$ of ideal contacts, where the series picture gives
-$1.030$ and $1.014$. The device is shorter than the mean free path, so
+$1.030$ and $1.014$. Figure~\ref{fig:contacts}(c) shows the potential
+on the axis: the drops at the contact planes grow as $T$ falls. The
+device is shorter than the mean free path, so
 an electron that a contact reflects returns to the neck without having
 lost its direction. Device and contacts then scatter as one object and
 their resistances do not add. We offer this as the likely reason and
@@ -506,9 +606,11 @@ Eq.~\eqref{eq:collimate}, at the two junction widths that give a strip
 the conductance of $T=0.5$ and $0.25$, the current at $1\THz$ is
 $0.08\pm0.02$ and $0.04\pm0.01\ \mu$A under the $300\nm$ gate and
 $-0.05\pm0.02$ and $-0.06\pm0.02\ \mu$A under the $30\nm$ gate: at or
-near the floor, $9$ to $14$ standard errors below the contacts of the same
+near the floor, $11$ to $17$ standard errors below the contacts of the same
 conductance that do not select by angle, and no more than $0.03\AW$ in
-magnitude. The shape rectification of the short funnel therefore needs
+magnitude. These are single runs in which the gas was still heating, so the size of what is left is uncertain; the loss relative to
+contacts that do not select by angle is not. The shape rectification of
+the short funnel therefore needs
 contacts that absorb at wide angles. Measured contact resistances do not
 say whether a contact does. The one-dimensional edge contacts to
 encapsulated graphene show about $150\ \Omega\um$ at a density of
@@ -518,23 +620,24 @@ contacts at about $2$~k$\Omega\um$~\cite{pandey2018all} correspond to a
 transparency below $0.1$ and are outside it. Chromium-gold edge contacts
 dope the graphene beside them $n$-type~\cite{handschin2017fabry}, which
 puts a junction in front of the contact for a hole channel and none for
-an electron channel.
-
-Three reservations apply to the contact runs. The model has no loss of
-energy to the lattice, and the driven gas is warmer the less its
-contacts absorb: its mean kinetic energy is $2.5\%$ above the
-equilibrium value between ideal contacts, $3$, $5$ and $7\%$ at
-$T=0.75$, $0.5$ and $0.25$, and $7$ and $14\%$, still rising after
-$20$ periods, between the collimating contacts. The two contact models
+an electron channel. Three caveats apply. The two contact models
 are the extremes of angular selection that could be stated simply, and
-neither is a model of a metal edge. And the distance to the contacts was
-not separated from the transit time: with ideal contacts and leads of
-$300\nm$ in place of $100\nm$ the current is $0.54$ and $0.67$ of its
-value for the two gates, at $fL/\vF=0.95$ in place of $0.55$.
+neither is a model of a metal edge. The model has no loss of energy to
+the lattice, so the driven gas is warmer the less its contacts absorb
+(Supplemental Material). And longer leads change two things at once,
+the distance from the contacts to the taper and the transit time, which
+we did not separate: with ideal contacts and leads of
+$300\nm$ in place of $100\nm$ ($fL/\vF=0.95$ in place of $0.55$) the
+current is $0.54$ and $0.67$ of its value for the two gates.
 
 The amplitude dependence differs from that of the imposed fields. At
 $0.05$~V the current is $0.10\pm0.02\ \mu$A under both gates, consistent
-with the square law through the $0.1$~V point. At $0.2$~V, which is above
+with the square law through the $0.1$~V point. A quadratic and a quartic
+term fitted to the points at $0.1$ and $0.2$~V reproduce it and give a
+small-signal response of $0.10\AW$ under the distant gate; the $0.12\AW$ of
+Eq.~\eqref{eq:computed} is the value at $0.1$~V, which is $0.7\,\EF/e$. The
+small-signal response is therefore $0.10$ to $0.12\AW$, and we quote
+the value at $0.1$~V. At $0.2$~V, which is above
 $\EF/e$, it is $2.56$ and $2.66\ \mu$A, $1.5$ and $1.4$ times the square
 law, where both imposed fields fell below it; the absorbed power follows
 $V_{a}^{2}$ within $7\%$, so $R_{\mathrm{abs}}$ rises to $0.20\AW$. Into a
@@ -542,89 +645,23 @@ matched dc load the conversion efficiency estimated from the
 short-circuit current and the static conductance,
 $\eta=\Idc^{2}/(4GP_{\mathrm{abs}})$, is $2\times10^{-5}$ at $0.1$~V,
 where the device absorbs $3.4\ \mu$W, and $1.5\times10^{-4}$ at $0.2$~V
-and $13\ \mu$W. As a detector, $N=1/(\Rant\,\mathrm{Re}\,Y_{1})=19$
+and $13\ \mu$W. The second figure is the largest amplitude computed and
+not a ceiling, since the current there still rises faster than the
+square law. As a detector, $N=1/(\Rant\,\mathrm{Re}\,Y_{1})=19$
 devices in parallel with their reactance tuned out absorb the available
 power, and the Johnson noise of their static conductance gives a
-noise-equivalent power of $130\pWrtHz$ at $1\THz$ and $300$~K, twice that
-of the plasmonic funnel at the same temperature.
+noise-equivalent power of $130\pWrtHz$ at $1\THz$ and $300$~K, against
+about $100\pWrtHz$ for the plasmonic funnel at the same temperature.
 
 The outcome for the short funnel is therefore narrower than the imposed
 fields suggested. A $0.55\um$ funnel with specular edges rectifies at
-$1\THz$ by its shape, at $0.10$ to $0.13\AW$ per absorbed watt for any
-mean free path from $100\nm$ up. That is the level of the plasmonic
-funnel at $300$~K, $0.09\AW$, and below its $0.21$ to $0.34\AW$ at
-$100$~K; it is not the factor of eight of Eq.~\eqref{eq:imposed}. Rough
-edges take from it according to their head-on specularity: half is left
-at $0.5$ and nothing at $0.2$, and etched edges have been measured on
-both sides of those marks. Contacts that reflect take little from it as
-long as they absorb at every angle, and all of it if they pass only
-electrons near normal incidence. Under a close gate the circuit term
-exceeds it.
-
-\begin{figure*}
-\includegraphics[width=\textwidth]{\figpath/fig10_ballistic_length.pdf}
-\caption{Length scaling of the ballistic response at an ac amplitude of
-$0.1$~V. (a) The five funnels of Table~\ref{tab:short} to scale, and the
-two short ones enlarged. (b) Rectified current relative to its
-quasi-static value against the reduced frequency, for a uniform field and
-no scattering; the band marks the fall from half response to zero. (c)
-Responsivity of the $0.55\um$ funnel G3 at $\lambda=700\nm$: per absorbed
-watt, Eq.~\eqref{eq:rabs} (thick), and for one device on a $75\ \Omega$
-antenna (thin, open symbols). (d) Responsivity per absorbed watt at
-$1\THz$ against device length for the two field profiles. The blue band in
-(c) and (d) is the range of the plasmonic funnel of
-Sec.~\ref{sec:plasmonic}, $0.07$ to $0.34\AW$. Error bars are one standard
-error.}
-\label{fig:length}
-\end{figure*}
-
-\begin{figure*}
-\includegraphics[width=\textwidth]{\figpath/fig11_selfconsistent.pdf}
-\caption{The $0.55\um$ funnel G3 with the field computed; $\lambda=700\nm$
-and an amplitude of $0.1$~V except in (f). (a) Static potential energy at
-a bias of $0.1$~V with the gate at $300\nm$, in units of the bias;
-contours every $0.1$; the dotted rectangles are the contact strips. (b)
-The same along the axis for the two gate distances, against the two
-imposed profiles of Sec.~\ref{sec:short}; colours and line styles as in
-(c). (c) Rectified current against
-frequency under the drive that leaves only the shape, for the imposed
-fields and for the computed field with the gate at $300\nm$ (full
-symbols) and $30\nm$ (open symbols); points within two standard errors of
-zero are not drawn. (d), (e) Shape against circuit for the two gate
-distances: the funnel under the shape-only drive, a straight strip of the
-same length with its drain tied to the gate, the funnel with its drain
-tied to the gate, and the mirror-symmetric funnel under the shape-only
-drive, which must give zero. (f) Responsivity at $1\THz$ for no
-scattering, mean free paths of $700$ and $100\nm$, and half-diffuse
-walls: per absorbed watt for the computed field (diamonds, full and open
-as in (c)), and by Eq.~\eqref{eq:rabs} for the imposed fields (circles:
-uniform; squares: drop at the neck). The band is the range of the
-plasmonic funnel. (g) Responsivity per absorbed watt at $1\THz$ for the
-computed field against the specularity of a head-on hit at the Fermi wave
-vector: walls of one specularity $p$ for all angles (grey circles) and
-rough walls that follow Eq.~\eqref{eq:rough} (black diamonds); full
-symbols and solid lines for the gate at $300\nm$, open symbols and dashed
-lines for $30\nm$. The bar marks the range measured for etched
-edges~\cite{taychatanapat2013electrically,masubuchi2012boundary,barnard2017absorptive,berdyugin2020minibands}. Error bars are one
-standard error.}
-\label{fig:pic}
-\end{figure*}
-
-\begin{figure*}
-\includegraphics[width=\textwidth]{\figpath/fig12_contacts.pdf}
-\caption{The $0.55\um$ funnel G3 between contacts that reflect, with the
-field computed; $\lambda=700\nm$, specular edges, an amplitude of
-$0.1$~V and the drive that leaves only the shape. (a) Rectified current
-at $1\THz$ against the transparency $T$ of the two contacts: one
-transparency for all angles (black diamonds) and the collimating contact
-of Eq.~\eqref{eq:collimate} (red squares), placed at the transparency
-that gives a clean strip the same conductance; full symbols for the gate
-at $300\nm$, open symbols for $30\nm$. The upper axis is the contact
-resistance that a transfer-length measurement would report. The lines
-are a resistor in series with the funnel as it is between ideal contacts
-(solid: gate at $300\nm$; dashed: $30\nm$); the grey band is the floor of
-the method. (b) The same per absorbed watt. (c) Static potential energy
-on the axis at a bias of $0.1$~V, in units of the bias, with the gate at
-$300\nm$. Error bars are one standard error.}
-\label{fig:contacts}
-\end{figure*}
+$1\THz$ by its shape, at $0.11$ to $0.13\AW$ per absorbed watt under the
+distant gate and $0.10$ to $0.15\AW$ under the near one, for any
+mean free path from $100\nm$ up. That is about twice the plasmonic
+funnel at $300$~K with its $12\um$ leads, $0.05\AW$, and below its $0.20$ to $0.26\AW$ at
+$100$~K between $0.3$ and $1\THz$; it is not the factor of thirteen of
+Eq.~\eqref{eq:imposed}. The plasmonic figures are per available watt for
+one device that absorbs nearly all of it; the ballistic figure is reached
+on an antenna only by about nineteen devices in parallel. What the edges,
+the contacts and the gate take from it is collected in
+Sec.~\ref{sec:discussion}.

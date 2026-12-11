@@ -4,31 +4,49 @@
 \subsection{Shape and circuit, regime by regime}
 
 Table~\ref{tab:verdict} and Fig.~\ref{fig:synthesis} collect the results.
-The Tesla valve fails in graphene in every regime, and for one reason. Its
+The Tesla valve fails in graphene in every case we computed, and for one
+reason. Its
 asymmetry is an inertial loss: it needs a fluid, and a Reynolds number of
-order ten. The ballistic electron gas is not a fluid, so the loops only add
-resistance. The viscous electron liquid is one, but in graphene its
+order ten. The ballistic electron gas is not a fluid, so the loops add
+resistance and no asymmetry of the valve's sign. The viscous electron
+liquid is one, but in graphene its
 Reynolds number is capped by the Fermi velocity at values where the valve
-gives a per cent or less, and the gate adds an asymmetry that is the same
-for a straight strip. At terahertz frequencies the valve is long compared
-with the plasmon wavelength and its resistance is two orders of magnitude
-from an antenna. The one electronic Tesla valve with a large
+gives three per cent at most, and the gate adds an asymmetry that is the
+same for a straight strip. At terahertz frequencies the valve is long compared
+with the plasmon wavelength and its resistance is one to two orders of
+magnitude from an antenna; neither a wider channel nor shorter leads
+brings its shape above $0.02\AW$, and a matched antenna does not bring
+its efficiency at the drift limit above $4\times10^{-5}$. The one electronic Tesla valve with a large
 diodicity~\cite{sarypov2026electron} works in another material, above a
 threshold current, in a regime that is not the steady laminar flow of this
 paper.
 
 The funnel rectifies in every regime, and what does the rectifying differs.
-In the electron fluid it is the circuit. In steady flow the shape leaves an
-inertial asymmetry of less than $10^{-3}$ inside the drift limit at the
-parameters of Table~\ref{tab:params}, the same with and without the gate,
+In the electron fluid it is mainly the circuit. In steady flow the shape
+leaves an inertial asymmetry of at most $10^{-2}$ inside the drift limit
+without damping and of less than $10^{-3}$ at the scattering times of
+Table~\ref{tab:params},
 while the connection of one contact to the gate
-produces a per cent at $43$~mV in any channel. At terahertz frequencies the
-gated funnel's rectification is that of its terminations: tying the drain
-to the gate and driving the source produces $0.1$ to $0.3\AW$ in a funnel,
-as it would in a plain channel of the same impedance, while the symmetric
-drive that leaves only the shape produces a comparable response only near a
-taper resonance at low temperature, and that response saturates first at
-large signal.
+produces a per cent at $43$~mV in any channel. At terahertz frequencies
+tying the
+drain to the gate and driving the source produces $0.05$ to $0.26\AW$ in the
+funnel with a $1\um$ neck ($0.05$ to $0.18\AW$ with a viscosity that does not fall
+with frequency), and a plain channel with the same leads, antenna and
+terminations gives a response of the same order. What the shape adds
+depends on how far the plasmon travels. With leads of $12\um$ the
+shape-only drive produces a third of the DS
+current at $100$~K and $2$ to $4\%$ of it at $300$~K between $0.3$ and
+$1\THz$, where the device is seven decay lengths long. With leads of
+$1\um$ at $300$~K it produces $4$ to $54\%$, $0.005$ to $0.08\AW$
+against $0.10$ to $0.18\AW$ (Table~\ref{tab:leads}), and a plain strip of
+that length with the same terminations gives $0.07$ to $0.19\AW$. The
+shape also gives a comparable response in the gated funnel with a $175\nm$
+neck at
+$100$~K, from about $0.9\THz$ up and at its taper resonance. At large
+signal the shape-only response falls below its square law at $0.3\THz$
+where that of the terminations rises above it. The split at $100$~K
+depends on the assumed viscosity and, like every $100$~K number, on the
+length of the resonator that the leads make (Sec.~\ref{sec:small}).
 
 In the ballistic gas it is the shape, together with the potential that the
 bias lays over it, and the first condition for it to work at a frequency
@@ -38,19 +56,23 @@ L\lesssim0.4\,\frac{\vF}{f} .
 \label{eq:criterion}
 \end{equation}
 This is the half-response point of Fig.~\ref{fig:length}(b), for a field
-spread over the device; with the field computed the $0.55\um$ funnel is at
-half response at $0.5\,\vF/L$. At $1\THz$ the criterion gives $0.4\um$.
-The $6\um$ funnel on which the dc asymmetry of geometric diodes is best
-documented is fifteen times too long, and its response at $1\THz$ exists
-only if the potential drop is confined to the neck. A statement that
+spread over the device; with the field computed the funnel $0.55\um$
+long is at half response at $0.5\,\vF/L$. At $1\THz$ the criterion gives $0.4\um$.
+Device D, the $6\um$ funnel on which the dc asymmetry of geometric
+diodes is best documented, is fifteen times too long, and its response at $1\THz$ exists
+only if the potential drop is confined to the neck. The static field
+computed for it is so confined
+(Sec.~\ref{sec:dc}), but its response at $1\THz$ with a computed field was
+not calculated, so for this device the criterion is established for a
+field spread over it and not otherwise. A statement that
 geometric diodes are or are not terahertz rectifiers has no content
 without the length, and the dc asymmetry of a long device is no guide: the
 best dc asymmetry at $\lambda=700\nm$ in Table~\ref{tab:short} belongs to
 devices between $0.55$ and $2\um$, and only the shortest of them still
 responds at $1\THz$ in a uniform field.
 
-Length is necessary and not sufficient. The $0.55\um$ funnel meets the
-criterion, and with an imposed potential it appears to give $0.7\AW$ per
+Length is necessary and not sufficient. With an imposed potential the
+$0.55\um$ funnel appears to give $0.7\AW$ per
 absorbed watt whatever the profile. With the potential computed it gives
 $0.12\AW$ at the room-temperature mean free path, because the bias does
 not go where either imposed profile puts it: a quarter is spent at the
@@ -59,57 +81,65 @@ present device. A uniform field is a common assumption of simulations of
 geometric diodes; self-consistent electrostatics was already known to
 roughly halve the static asymmetry~\cite{truccolo2024comprehensive}, and
 here it reduces a static asymmetry of $1.56$ to $1.05$ and the terahertz
-response sixfold. Four further conditions follow from
-Sec.~\ref{sec:pic}. The mean free path is the least of them: from no
-scattering to $100\nm$ the response per absorbed watt changes from $0.13$
-to $0.10\AW$. The edges are the least known. With one specularity for
-all angles the response would be halved by one diffuse reflection in six;
-with the angle dependence of a rough edge, Eq.~\eqref{eq:rough}, it is
-halved at a head-on specularity of $0.5$ and lost at $0.2$, because the
-walls of the taper are met obliquely. The values measured for etched
+response five- to sevenfold. Three further conditions follow from
+Sec.~\ref{sec:pic}, and the mean free path is not one of them: from no
+scattering to $100\nm$ the response per absorbed watt changes only from
+$0.13$ to $0.11\AW$ under the distant gate. The edges are the least known. With
+the angle dependence of a rough edge, Eq.~\eqref{eq:rough}, the response
+is halved at a head-on specularity of $0.5$ and zero near $0.2$, and a
+still rougher edge gives a reversed current of a quarter to two fifths of
+the specular magnitude; the values measured for etched
 edges, from near zero to
 $0.8$~\cite{taychatanapat2013electrically,masubuchi2012boundary,barnard2017absorptive,berdyugin2020minibands},
-lie on both sides of those marks. The contacts are the third, and
+lie on both sides of those marks. The contacts come next, and
 their resistance is the wrong measure of them. Contacts that reflect
 three quarters of the arriving electrons at every angle, at
 $340\ \Omega\um$ each, leave $0.12\AW$ per absorbed watt under the far
 gate and $0.07\AW$ under the near one, where the same resistance in
 series would leave $0.03\AW$; contacts of the same conductance that pass
 only electrons near normal incidence leave $0.03\AW$ or less, of
-either sign. A
-device shorter than the mean free path and its contacts are one
-scatterer. And the gate
+either sign. And the gate
 must be far: under
 a gate at $30\nm$ a straight strip with its drain tied to the gate
 rectifies twice the current of the funnel shape at $1\THz$, so that the
 circuit takes over in the ballistic gas as it did in the fluid.
-Shape-based rectification at terahertz frequencies, then, exists in one
-of the three transport limits, in devices of half a micrometre and below
+
+At room temperature, then, shape-based rectification at terahertz
+frequencies is found in two places. One is the ballistic limit,
+in devices of half a micrometre and below
 with a distant gate, with edges in the upper half of the range
 measured for etched edges and with contacts that absorb electrons
-arriving obliquely, and at its best it
-equals the circuit term of the plasmonic element at room temperature.
+arriving obliquely. The other is the fluid funnel with leads of a
+micrometre, a quarter of the plasmon decay length, where the shape gives up to
+$0.08\AW$, the terminations of the same device $0.10$ to $0.18\AW$ and
+those of a strip $0.07$ to $0.19\AW$. At its best the ballistic shape term
+is comparable with the circuit term of the plasmonic
+element at room temperature, $0.12$ against $0.05$ to $0.18\AW$
+depending on the length of the leads. The
+two figures are normalised differently: the first is per watt absorbed by
+a matched array of nineteen devices, the second per available watt for
+one device that absorbs nearly all of it.
 
 \begin{table*}
 \caption{Rectification by geometry and regime. $A$: ballistic asymmetry at
 $0.1$~V; $D$: asymmetry of the voltage in steady flow; $\RI$: current
 responsivity into a $75\ \Omega$ source; $R_{\mathrm{abs}}$: per absorbed
 watt, Eq.~\eqref{eq:rabs} for the imposed fields and
-Eq.~\eqref{eq:computed} for the computed one. ``Shape only'' is the symmetric termination; DS
+Eq.~\eqref{eq:computed} for the computed one. ``Shape only'' is the shape-only drive; DS
 has the drain tied to the gate.}
 \label{tab:verdict}
 \begin{ruledtabular}
 \begin{tabular}{L{0.15\textwidth}L{0.31\textwidth}L{0.24\textwidth}L{0.23\textwidth}}
 Regime & Funnel & Classical Tesla valve & What limits it \\
 \hline
-Ballistic, dc & $A=1.6$ to $1.9$ clean; $1.1$ to $1.6$ at $\lambda=700\nm$, by length and field profile; device D with the field computed: $1.02$ & $A=0.89$ to $1.08$, no systematic sign & reciprocity; needs the bias landscape \\
-Viscous, dc, no gate & $|D-1|\leq10^{-2}$ within the drift limit & $10^{-3}$ to $3\times10^{-2}$ within the drift limit & drift speed below $0.3\,\vF$ caps $\Rey$ \\
+Ballistic, dc & uniform field: $A=1.6$ to $1.9$ clean, $1.1$ to $1.6$ at $\lambda=700\nm$, depending on length; drop at the neck: $1.4$ to $1.5$ and $0.9$ to $1.2$; field computed: $1.02$ (device D), $1.05$ (G3) & $A=0.89$ to $1.08$; $0.89$ in the clean limit, otherwise no systematic sign & reciprocity; needs the bias landscape \\
+Viscous, dc, no gate & $|D-1|\leq10^{-2}$ within the drift limit & $10^{-3}$ to $3\times10^{-2}$ within the drift limit ($1\um$ valve) & drift speed below $0.3\,\vF$ caps $\Rey$ \\
 Viscous, dc, gated & contacts exchanged: $<10^{-3}$; polarity reversed: $0.48\,V/U_{0}$ & the same polarity term; exchange $<10^{-3}$ & the polarity term is the gate, in any channel \\
-Plasmonic, shape only & $10^{-4}$ to $0.13\AW$; $0.22\AW$ at taper resonance & $10^{-5}$ to $10^{-3}\AW$; $0.02\AW$ at resonance & plasmon damping; saturates first \\
-Plasmonic, DS & $0.07$ to $0.34\AW$; $\eta<1\%$ & $0.02$ to $0.1\AW$ at $6$ to $11$~k$\Omega$ & $r^{2}$; gate overdrive; contacts \\
-Ballistic, $1\THz$, $6\um$ & $\RI=0.05\AW$ (uniform field); $0.2$ to $0.45\AW$ (drop at neck) & none ($A=1$ at dc) & length: $fL/\vF=6$ \\
-Ballistic, $1\THz$, $0.55\um$, imposed field & $R_{\mathrm{abs}}=0.7\AW$, either profile; $0.14$ to $0.42\AW$ with rough edges or $\lambda=100\nm$ & none & the field is not computed \\
-Ballistic, $1\THz$, $0.55\um$, computed field & $R_{\mathrm{abs}}=0.12\AW$ with specular edges; $0.10\AW$ at $\lambda=100\nm$; rough edges: half at a head-on specularity of $0.5$, zero at $0.2$; contacts of transparency $0.25$: $0.07$ to $0.12\AW$; collimating contacts: none; $\RI=0.012$ to $0.026\AW$ & not computed & contact drops; edges; angular selection at the contacts; under a $30\nm$ gate the circuit term is larger; $\eta\sim10^{-4}$ \\
+Plasmonic, shape only & up to $0.10\AW$ at $100$~K and $2.3$~mA/W at $300$~K ($1\um$ with $12\um$ leads, to $1\THz$); up to $0.08\AW$ at $300$~K with $1\um$ leads; $0.21\AW$ at the taper resonance ($175\nm$) & $175\nm$ valve: below $8\times10^{-4}\AW$ below $0.3\THz$, $0.018\AW$ at resonance; $1\um$ valve: below $9\times10^{-4}\AW$ at $300$~K, $0.021\AW$ at most at $100$~K & plasmon damping and the length of the leads; viscosity at $100$~K; falls below its square law at large signal \\
+Plasmonic, DS & $0.05$ to $0.26\AW$ ($1\um$, to $1\THz$; to $0.18\AW$ with a constant viscosity); $0.10$ to $0.18\AW$ at $300$~K with $1\um$ leads; $\eta=10^{-5}$ to $7\times10^{-5}$ at a drift of $0.3\,\vF$ at the reference point and up to $1.2\times10^{-4}$ under thin gates in the time domain, $0.09\%$ at $0.95\,\vF$, on $75\ \Omega$ & $0.004$ to $0.09\AW$ at $6$ to $11$~k$\Omega$ ($175\nm$); $0.009$ to $0.09\AW$ at $0.8$ to $2.9$~k$\Omega$ ($1\um$) & $r^{2}$; the drift limit; contacts; contact condition, temperature and viscosity of the gas \\
+Ballistic, $1\THz$, $6\um$, imposed field & $\RI=0.05\pm0.04\AW$, consistent with zero (uniform field); $0.2$ to $0.45\AW$ (drop at neck) & not computed & length, $fL/\vF=6$, if the field is spread over the device; not computed with the field computed \\
+Ballistic, $1\THz$, $0.55\um$, imposed field & $R_{\mathrm{abs}}=0.7\AW$, either profile; $0.14$ to $0.42\AW$ with half-diffuse edges or $\lambda=100\nm$ & not computed & the field is not computed \\
+Ballistic, $1\THz$, $0.55\um$, computed field & $R_{\mathrm{abs}}=0.12\AW$ with specular edges; $0.11\AW$ at $\lambda=100\nm$; rough edges: half at a head-on specularity of $0.5$, zero near $0.2$, $-0.03$ to $-0.05\AW$ at $0.05$; contacts of transparency $0.25$: $0.07$ to $0.12\AW$; collimating contacts: $0.03\AW$ or less in magnitude; $\RI=0.012$ to $0.026\AW$ & not computed & contact drops; edges; angular selection at the contacts; under a $30\nm$ gate the circuit term is larger at $1\THz$; $\eta\sim10^{-4}$ at $0.2$~V \\
 \end{tabular}
 \end{ruledtabular}
 \end{table*}
@@ -118,17 +148,21 @@ Ballistic, $1\THz$, $0.55\um$, computed field & $R_{\mathrm{abs}}=0.12\AW$ with 
 \includegraphics[width=\textwidth]{\figpath/fig8_synthesis.pdf}
 \caption{Synthesis. (a) Current responsivity against frequency for every
 mechanism: the plasmonic $1\um$ funnel with the Dyakonov-Shur termination
-and with the symmetric drive that isolates the shape, the Tesla valve, the
+and with the shape-only drive, the Tesla valve, the
 $6\um$ ballistic funnel with a uniform field and with the potential drop
 confined to the neck, all into a $75\ \Omega$ source, and the $0.55\um$
 ballistic funnel with the field computed (gate at $300\nm$, shape-only
-drive), for one device on the same source and per absorbed watt. Solid
+drive), for one device on the same source and per absorbed watt; the
+last curve is the only one not referred to the available power of the
+source. Solid
 lines: $100$~K parameters or the clean ballistic limit; dashed: $300$~K
 or $\lambda=700\nm$. Points consistent with zero are not drawn. (b)
 Noise-equivalent power of the simulated elements, which is Johnson
 limited and assumes ideal coupling, against measured graphene terahertz
 detectors (Table~\ref{tab:detectors}); the ballistic array is that of
-Sec.~\ref{sec:pic}.}
+Sec.~\ref{sec:pic}. The $100$~K curves of the plasmonic funnel end at
+$0.91\THz$, the last frequency of the sweep below $1\THz$; above $1\THz$
+they are not converged with the mesh.}
 \label{fig:synthesis}
 \end{figure*}
 
@@ -138,60 +172,51 @@ Table~\ref{tab:detectors} and Fig.~\ref{fig:synthesis}(b) place the
 simulated elements against measured graphene terahertz detectors. At room
 temperature the best reported devices have noise-equivalent powers of $100$
 to $130\pWrtHz$ referred to the optical power at
-$0.4\THz$~\cite{generalov2017graphene,ludwig2024terahertz}, with an
-estimate of $51\pWrtHz$ at $0.33\THz$ for an epitaxial bilayer
-device~\cite{qin2017room}, and $80$ to
+$0.4\THz$~\cite{generalov2017graphene,ludwig2024terahertz} and $80$ to
 $160\pWrtHz$ referred to a diffraction-limited spot at $2.5$ to
 $2.8\THz$~\cite{castilla2019fast,viti2020hbn}; most others lie between
 $0.5$ and
-$2$~nW/Hz$^{1/2}$~\cite{spirito2014high,zak2014antenna,bandurin2018dual,tong2015antenna},
-the first devices were at tens of
-nW/Hz$^{1/2}$~\cite{vicarelli2012graphene}, and four-terminal ballistic
+$2$~nW/Hz$^{1/2}$~\cite{spirito2014high,zak2014antenna,bandurin2018dual,tong2015antenna,cai2014sensitive,asgari2021chip},
+and four-terminal ballistic
 rectifiers of encapsulated graphene have been reported at
-$34\pWrtHz$ below $0.7\THz$~\cite{auton2017terahertz} and, at $3\THz$ and
-$4$~K, at $20$ to $30\pWrtHz$~\cite{shi2026ballistic}; funnel rectifiers of
-chemical vapor deposited graphene, with a mean free path below the device
-size, are at $29$~nW/Hz$^{1/2}$~\cite{hemmetter2026enhanced}. The
-Johnson-limited $60\pWrtHz$ of the DS-terminated $1\um$ funnel at $300$~K,
-or $150\pWrtHz$ with $300\ \Omega\um$ contacts, is therefore where the best
-measured devices already are, and its voltage responsivity of $50$~V/W is
-within their range of $1$ to $100$~V/W. The idealised model holds no hidden
-order of magnitude; the comparison supports the model rather than
+$34\pWrtHz$ below $0.7\THz$~\cite{auton2017terahertz}. The
+Johnson-limited $100\pWrtHz$ of the DS-terminated $1\um$ funnel at $300$~K,
+or $250$ to $270\pWrtHz$ with $300\ \Omega\um$ contacts between $0.3$ and
+$1\THz$, is therefore in the range of the best
+measured devices, and its voltage responsivity of $30$~V/W is
+within their range of $1$ to $100$~V/W: the comparison supports the model rather than
 promising an improvement. The matched array of $0.55\um$ ballistic funnels
-is at $130\pWrtHz$ at $1\THz$ and room temperature, twice the figure of
-the plasmonic element at that temperature and again where the best
+is at $130\pWrtHz$ at $1\THz$ and room temperature, again where the best
 measured room-temperature devices are; it assumes nineteen devices matched
 to the antenna, specular edges (at a head-on specularity of $0.5$ the
 figure doubles), contacts that absorb at all angles and no parasitic
-capacitance, and it is
-four times the value reported for the encapsulated ballistic
-rectifiers~\cite{auton2017terahertz}. At low temperature, encapsulated devices reach
+capacitance. At low temperature, encapsulated devices reach
 $0.2\pWrtHz$ at $10$~K and
 $0.13\THz$~\cite{bandurin2018resonant,gayduchenko2021tunnel} and
-$18\pWrtHz$ at $77$~K and $2.8\THz$~\cite{viti2020hbn}; the simulated $17$
-to $27\pWrtHz$ at $100$~K, and $1\pWrtHz$ at low density, lie in the same
+$18\pWrtHz$ at $77$~K and $2.8\THz$~\cite{viti2020hbn}; the simulated $22$
+to $28\pWrtHz$ at $100$~K, and $1.3\pWrtHz$ at low density, lie in the same
 range. Three caveats apply. Nearly all reported values, like ours, are
 computed from the Johnson noise of the measured resistance and not from
-measured noise. The reference power differs between reports (total beam,
-power delivered to the antenna, or power scaled to a diffraction-limited
-spot), and values normalised to the active device area are not comparable
+measured noise. The reference power differs between reports, and values normalised to the active device area are not comparable
 and are left out. And part of the measured response of graphene detectors
 is photothermoelectric~\cite{cai2014sensitive,castilla2019fast,ludwig2024terahertz},
 which the model does not contain. The room-temperature incumbent is better
 than any of these: commercial zero-bias Schottky detectors have typical
 noise-equivalent powers of $5$ to $27\pWrtHz$ from $0.22$ to
 $1.1\THz$~\cite{vdi2026detectors}, which the simulated plasmonic funnel
-reaches only at $100$~K and the simulated ballistic array does not reach.
+reaches only at $100$~K and the simulated
+ballistic array does not reach.
 
 \begin{table*}
 \caption{Measured graphene terahertz detectors and the simulated element.
 Responsivity and NEP as stated by the authors; the last column gives the
 power to which they are referred: the power in a diffraction-limited spot,
-the full optical beam power, the power delivered to the antenna, an
+the full optical beam power, the power delivered to the antenna, the
+power incident on the device, an
 extrinsic figure, the waveguide input, or, for this work, the available
-power with ideal coupling or the power absorbed by a matched array. NEPs are estimated from Johnson noise except the one marked with
-a double dagger, which was measured; the commercial values are typical
-specifications. Entries marked with a dagger were read from the abstract
+power with ideal coupling or the power absorbed by a matched array. NEPs are estimated from Johnson noise except those marked with
+a double dagger, which were measured; the commercial values are typical
+specifications. The responsivity of Ref.~\cite{ludwig2024terahertz} is that at $0.4\THz$. Entries marked with a dagger were read from the abstract
 only.}
 \label{tab:detectors}
 \begin{ruledtabular}
@@ -202,70 +227,88 @@ Reference & Device and mechanism & $f$ (THz) & $T$ (K) & Responsivity & NEP (pW/
 \cite{spirito2014high} & bilayer FET & 0.29 to 0.36 & 300 & 1.2 V/W & $2\times10^{3}$ & spot \\
 \cite{zak2014antenna}$^{\dagger}$ & CVD FET, bow-tie antenna & 0.6 & 300 & 14 V/W & 515 & optical \\
 \cite{generalov2017graphene} & CVD FET, bow-tie antenna & 0.4 & 300 & 74 V/W & 130 & optical \\
-\cite{ludwig2024terahertz} & CVD FET, bow-tie antenna & 0.4 & 300 & 59 to 63 V/W & 101 to 114 & optical \\
+\cite{ludwig2024terahertz} & CVD FET, bow-tie antenna & 0.4; 1.0 & 300 & 59 to 63 V/W & 101 to 114; 479 & optical \\
 \cite{bandurin2018dual} & encapsulated FET & 0.13 & 300 & 20 V/W & 600 & antenna \\
 \cite{bandurin2018resonant} & encapsulated bilayer FET & 0.13 & 10 & $>3$ kV/W & 0.2 & antenna \\
 \cite{tong2015antenna} & thermoelectric, patch antenna & 1.9 & 300 & 4.9 V/W & $1.7\times10^{3}$\,$^{\ddagger}$ & optical \\
+\cite{cai2014sensitive} & photothermoelectric, dissimilar contacts & 2.5 & 300 & $>10$ V/W & $<1.1\times10^{3}$\,$^{\ddagger}$ & on device \\
 \cite{castilla2019fast} & photothermoelectric p-n junction & 2.5 & 300 & 105 V/W & 80 & spot \\
 \cite{viti2020hbn} & photothermoelectric and plasma wave & 2.8 & 300; 77 & 49; 180 V/W & 160; 18 & spot \\
+\cite{asgari2021chip} & CVD, photothermoelectric, antenna coupled & 2.8 & 300 & & 600 & spot \\
 \cite{auton2017terahertz}$^{\dagger}$ & four-terminal ballistic rectifier & up to 0.69 & 300 & 764 V/W & 34 & extrinsic \\
 \cite{qin2017room}$^{\dagger}$ & epitaxial bilayer FET & 0.33 & 300 & 30 V/W & 51 & not verified \\
 \cite{shi2026ballistic} & four-terminal ballistic rectifier & 3.0 & 4; 300 & 77; 6 V/W & 20 to 30 (4 K) & spot \\
 \cite{hemmetter2026enhanced} & CVD four-terminal funnel rectifier & 0.49 to 0.68 & 300 & 0.77 V/W & $2.9\times10^{4}$ & optical \\
 \cite{vdi2026detectors} & commercial zero-bias Schottky & 0.22 to 1.1 & 300 & 750 to 2200 V/W & 5 to 27 & waveguide \\
+\cite{vdi2026detectors} & same & 0.9 to 1.4 & 300 & 100 V/W & 203 & waveguide \\
 \hline
-This work & $1\um$ funnel, DS, simulated & 0.3 to 1 & 300 & 0.09 A/W, 52 V/W & 60; 150 with contacts & available \\
-This work & same & 0.3 to 1 & 100 & 0.21 to 0.34 A/W, 36 to 58 V/W & 17 to 27 & available \\
-This work & same, $5\times10^{10}\percm$ & 0.3 & 100 & & 0.9 & available \\
+This work & $1\um$ funnel, DS, simulated & 0.3 to 1 & 300 & 0.05 A/W, 30 V/W & 100; 250 to 270 with $300\ \Omega\um$ contacts & available \\
+This work & same & 0.3 to 1 & 100 & 0.20 to 0.26 A/W, 35 to 45 V/W & 22 to 28 & available \\
+This work & same, constant viscosity & 0.3 to 1 & 100 & 0.055 to 0.18 A/W & 32 to 100 & available \\
+This work & same, $5\times10^{10}\percm$ & 0.3 & 100 & & 1.3 & available \\
 This work & $0.55\um$ ballistic funnel, computed field, matched array, simulated & 1 & 300 & 0.12 A/W & 130 & absorbed \\
 \end{tabular}
 \end{ruledtabular}
 \end{table*}
 
-For energy conversion the conclusion does not depend on such comparisons,
-and its framework is not new. The efficiency of a field-effect detector is
-quadratic in the amplitude up to the gate swing and has its maximum, of the
+For energy conversion the conclusion does not depend on such comparisons.
+The efficiency of a field-effect detector has its maximum, of the
 order of ten per cent, below threshold~\cite{kachorovskii2013performance};
 silicon transistor rectennas work there and have reached $13.6\%$ at
-$263\GHz$~\cite{khan2022cmos}. What the present calculation adds is the
-graphene case. A gapless monolayer has no subthreshold regime, the voltage
+$263\GHz$~\cite{khan2022cmos}. A gapless monolayer has no subthreshold regime, the voltage
 scale of its gated fluid is the gate overdrive, and the efficiency at an
-amplitude equal to the overdrive is the pure number $r^{2}\Rant/\Rdc$ of
-Eq.~\eqref{eq:eta}. For a funnel on a real antenna that number is of order
-$10^{-2}$, and no density or gate distance in the hydrodynamic window
-raises it; a low density or a thin gate moves the power at which the bound
-is reached from a milliwatt to a microwatt, which is useful for matching a
+amplitude equal to the overdrive would be the pure number $2r^{2}\Rant/\Rdc$ of
+Eq.~\eqref{eq:eta}, of order $10^{-2}$ for a funnel on a real antenna.
+The Dirac gas does not get that far. Its drift speed reaches $0.3\,\vF$
+at $0.07$ to $0.2$ of the overdrive at the reference point,
+where the efficiency is $10^{-5}$ to
+$7\times10^{-5}$. By the square law the efficiency at that drift is at most
+$6\times10^{-4}$ for
+any density or gate distance in the degenerate window, on a $75\ \Omega$
+antenna or a matched one; followed in time at the five
+thin-gate points that carry that figure it is
+$1.2\times10^{-4}$ at most, and the $100$~K values several times larger
+need a viscosity that falls with frequency (Sec.~\ref{sec:operating}).
+All of these figures scale as the square of the assumed limit. The ideal
+gas of the reference device was followed to $0.95\,\vF$ and reaches $0.09\%$
+there on a rising curve. A low density moves the power at which the limit
+is reached from tens of microwatts to less than one, which is useful for matching a
 detector's dynamic range to its signal, and nothing more. Realistic
-contacts of $100$ to $300\ \Omega\um$ cost a further factor two to five.
-The ballistic funnel has a lower voltage scale, the Fermi energy, and a
-lower efficiency still: $10^{-4}$ at $13\ \mu$W per device, the largest
-amplitude computed. A conversion efficiency of $58\%$ at
+contacts of $100$ to $300\ \Omega\um$ cost a further factor two to eight.
+The ballistic funnel has a lower voltage scale, the Fermi energy. With
+its field computed it converts $10^{-4}$ of the absorbed power at
+$13\ \mu$W per device, the largest
+amplitude computed, which is more than the plasmonic element converts at
+that power; its current still rises faster than the square
+law there, so that this figure is not a ceiling. A conversion efficiency of $58\%$ at
 $0.9\THz$ has been predicted by simulation for a graphene
 rectenna~\cite{dragoman2016graphene}, but its rectifier is a Schottky
 junction between graphene and a semiconductor, not a geometric or plasmonic
-element. Within the mechanisms studied here a graphene rectenna has no
-harvesting regime.
+element. Within the mechanisms and amplitudes studied here we find no
+harvesting regime for a graphene rectenna.
 
 A designer who wants a graphene terahertz detector from these shapes
 should therefore read the results as follows. In a gated device of a
-micrometre or more, use the funnel as a matched horn, not as a diode: its
-value is the impedance it presents and the taper resonance. Terminate the
+micrometre or more, do not expect the funnel to act as a diode: at room
+temperature a plain strip with the same terminations does as well. A
+taper earns its place there only as a matched horn at its resonance,
+which we find at $100$~K (Sec.~\ref{sec:small}).
+Terminate the
 channel asymmetrically, since that is where the rectification comes from,
-put the saturation knee at the expected power by choice of density and
+put the drift limit at the expected power by choice of density and
 gate distance, and spend the fabrication effort on the contacts, because a
 resistive drain contact removes the asymmetry it is supposed to serve. If
-the device is to rectify by its shape, make it short, by
-Eq.~\eqref{eq:criterion}: half a micrometre for $1\THz$, leads included.
-Spend the effort on the edges before the mobility, since a mean free path
-of $100\nm$ costs a fifth of the response while an rms edge roughness
-of $2\nm$ costs half and $3\nm$ all of it, and establish the
-specularity of the edges of the process first, since the values measured
-for etched edges run from those that would leave nothing to those that
-would leave four fifths; ask of the contacts that they absorb
-electrons arriving at wide angles before asking for a low resistance,
-since a transparency of a quarter costs little and a collimating
-junction in front of the metal costs everything; keep the gate farther away than the device is long, or accept that
-the gate connection does the rectifying; and provide for the impedance,
+the device is to rectify by its shape, make it short: $0.4$ to
+$0.5\um$ for $1\THz$, leads included [Eq.~\eqref{eq:criterion} and the
+half-response point with the computed field].
+Establish the specularity of the edges of the process before the
+mobility, since a mean free path
+of $100\nm$ costs a seventh to a quarter of the response while an rms edge roughness
+of $2\nm$, in the model of Eq.~\eqref{eq:rough}, costs half and $3\nm$
+all of it. Ask of the contacts that they absorb
+electrons arriving at wide angles before asking for a low resistance.
+Keep the gate at half the length of the device or farther, and provide
+for the impedance,
 since one such funnel is a kilohm. Expect no more than the circuit term
 gives. Do not judge a geometric diode for terahertz use by its dc
 asymmetry, nor by a simulation with an imposed field. Do not add Tesla
@@ -273,79 +316,112 @@ loops.
 
 \subsection{Limitations}
 
-There is no experiment here. The solvers are validated against analytic
-limits. The one measured asymmetry that can be set beside them at equal
-bias, $1.03$ to $1.04$ for device D at $0.1$~V, is consistent with the
-computed-field value of $1.02$, but it is too close to one, and the
-measured device too much more resistive than the modelled one, to test
-the model (Sec.~\ref{sec:dc}). Most idealisations favour the device. That is
+There is no experiment here: the solvers are validated against
+analytic limits and published benchmarks, not against a measurement on
+these devices. Most idealisations favour the device. That is
 the safe direction for the negative results, on the Tesla valve and on the
 conversion efficiency, and the unsafe one for the positive result on the
-short ballistic funnel, which computing the field reduced sixfold, which
-the rougher of the etched edges that have been measured would remove, as
-would contacts that collimate, and which remains an upper estimate.
+short ballistic funnel, which computing the field reduced five- to
+sevenfold and which remains an upper estimate. The following could change
+a conclusion.
 
-The ballistic model of the $6\um$ device and of the length scaling
-imposes its potential and has no displacement current. For the $6\um$
-device the terahertz result depends entirely on the length of the drop,
-and the scaling curve of Fig.~\ref{fig:length}(b) was confirmed with a
-computed field for one device only, through its roll-off. For the
-$0.55\um$ funnel the field is computed, in a model with limits of its
-own. The dielectric is uniform. The contacts are equipotential
-strips that do not dope the graphene beneath or beside them. Between
-ideal ones a quarter of the bias drops at the contact planes within
-three grid cells. The two contacts that reflect are the extremes of
-angular selection, one transparency for all angles and a smooth
-junction, and which of them a metal edge resembles is not known to us.
-The gas loses no energy to the lattice, so that it is $3$ to $7\%$
-warmer in kinetic energy between contacts that reflect at all angles and
-up to $14\%$, and not yet steady, between collimating ones; the points
-at a transparency of $0.75$ and those with collimating contacts are
-single runs. The static pair for device D shares these limits. Its
-asymmetry is the same at two particle numbers and its conductance
-differs by $2.5\%$ between them; the gas was still warming at the end of
-the averaging window, by one per cent of its kinetic energy across it;
-and the bias of the measured $1.66$, about $1.5$~V, is beyond what a
-model without optical phonons, interband processes and heat loss can be
-asked. The electrons are classical particles in a classical field,
-with five to seven modes in the neck, and they interact through the
-common field only; short-range electron-electron scattering enters
-through the $100\nm$ bound. The rough edge follows
-Eq.~\eqref{eq:rough}, which is the Kirchhoff result: it ignores the
-correlation length of the roughness, is least reliable towards grazing
-incidence, and has not been tested against a measurement on graphene,
-since none resolves the angle of incidence. Reading a focusing ratio as
-the head-on specularity is our interpretation, and we found no measured
-rms roughness of an etched graphene edge. All rough-edge points but one,
-and the points of the single-specularity scan between $p=0.7$ and $0.9$,
-are single runs. The search for measurements of edge specularity was a
-bounded one and not a survey.
-The antenna is a voltage source, with its
-$75\ \Omega$ entering through the computed admittance; the matched array
-is an idealisation, and no array or antenna was modelled. Rectified
-currents below about $0.05\ \mu$A are not resolved. Two results of
-Sec.~\ref{sec:pic} are reported without an explanation: the reversal of
-the strip's current near the plasma resonance at $3\THz$, where three
-frequencies do not resolve the resonance, and the rise of the funnel's
-current above the square law at $0.2$~V. No model of the crossover between
-the ballistic and the fluid limit is offered: the two terahertz models
-describe the same gate and nearly the same density, $1.4\times10^{12}$
-and $10^{12}\percm$, in opposite limits of the electron-electron
-scattering rate, and a real device at room temperature lies between
-them.
-
-The plasmonic and the gated steady-flow models use a local gate
-capacitance, which is least accurate for the $175\nm$ neck under a $30\nm$
-gate; they have ideal contacts except where stated, perfect coupling to an
-antenna represented by its resistance, and Johnson noise only. They contain
-no electron heating, and so none of the photothermoelectric response that
-contributes to measured graphene detectors; the fluid description is
-quantitative to about $0.3\THz$ at $100$~K and $1\THz$ at $300$~K, where
-$\omega\tauee=1$, and indicative beyond. The low-bias shape term of the
-gated steady flow is bounded, not resolved. Finally, two experiments on
+\begin{enumerate}
+\item \emph{No measurement tests the models.} The one measured asymmetry
+that can be set beside them at equal bias, $1.03$ to $1.04$ for device D
+at $0.1$~V, is consistent with the computed-field value of $1.02$, but it
+is too close to one, and the measured device too much more resistive than
+the modelled one, to be a test (Sec.~\ref{sec:dc}). Two experiments on
 electronic Tesla valves are outside what the models reproduce: the
 rectification reported in graphene at low
 current~\cite{geurs2020rectification} is not obtained from steady
 hydrodynamics with or without the gate, and the large diodicity above
 threshold in GaAs~\cite{sarypov2026electron} belongs to a regime of
-unsteady, heated flow that was not computed.
+unsteady, heated flow that was not computed. No Tesla valve was computed
+as a ballistic device with its field or under an ac drive.
+\item \emph{The drift limit is an estimate.} The value of $0.3\,\vF$
+rests on estimates of heating and of phonon emission that place it
+between $0.2$ and $0.4\,\vF$ (Sec.~\ref{sec:model-plasmonic}), and the
+powers and efficiencies quoted at the limit scale as its square. Above it
+the large-signal results are those of the ideal gas and not of a sample,
+and the $0.09\%$ near $\vF$ is one device on a ladder of coarse steps,
+not a bound.
+\item \emph{The $100$~K parameter set is at the edge of the fluid
+regime.} The fluid description requires an electron-electron mean free
+path well below the channel width. At $300$~K that path is $0.1\um$,
+which holds for the $1\um$ devices and marginally for the $175\nm$ ones.
+At $100$~K it is $0.4$ to $1\um$, depending on whether it is taken from
+the viscosity or from the collision time, so that the $100$~K set
+describes a fluid at the edge of its regime in the $1\um$ devices and
+outside it in the $175\nm$ ones; we use it as the fluid limit of a
+calculation that takes the same shapes through both limits, not as a
+prediction for a device at that temperature. In frequency the
+description is quantitative up to $\omega\tauee=1$, which is $0.16\THz$
+at $100$~K and $1.6\THz$ at $300$~K, and indicative beyond; the $100$~K
+results quoted between $0.3$ and $2\THz$, the taper resonance among them,
+lie beyond.
+\item \emph{The viscosity at $100$~K.} Whether it falls with frequency
+decides the upper third of the $100$~K responsivities of the reference
+device, by a factor of three to four its efficiency at the drift limit at
+$1\THz$, and by a factor of five to eight the efficiency at the limit
+under gates of $5$ and $10\nm$ at $0.3\THz$, which is where the largest
+efficiencies of the grid are (Table~\ref{tab:ladders}). No large-signal
+calculation here contains the viscoelastic term, and the low-density
+points of the grid were not examined without it.
+\item \emph{Other choices inside the fluid model} move its terahertz
+numbers by the amounts of Table~\ref{tab:sens}: up to a third from the
+condition at the contacts and a fifth from the temperature of the gas.
+The scattering times are held fixed over the density and gate grid,
+whose low-density edge is the least degenerate part of it and the source
+of its best noise figures. Our momentum equation differs from the one
+behind the photoresponse theory of Ref.~\cite{tomadin2013theory}, which
+would give a uniform channel $1.3$ to $1.9$ times our response
+(Sec.~\ref{sec:model-plasmonic}). The large-signal runs are on the
+coarser mesh, and the friction and the viscous term of
+Eq.~\eqref{eq:exact} keep their low-speed form.
+\item \emph{The leads.} The lead length was varied systematically for
+the $1\um$ funnel at the reference point only; the $175\nm$ funnel and
+the $1\um$ valve were run with one shorter lead. The $100$~K sweeps with shorter leads, in
+which a plain channel gives a larger DS response than any funnel and one
+of the opposite sign, were not checked against the mesh and are not
+explained.
+\item \emph{The long ballistic device.} The model of the $6\um$ device
+and of the length scaling imposes its potential and has no displacement
+current, and for that device the terahertz result depends entirely on
+the length of the drop. Its static field has been computed and is
+concentrated at the neck; its terahertz response with a computed field
+has not, and that is the calculation that would decide whether the long
+device is slow. The scaling curve of Fig.~\ref{fig:length}(b) was
+confirmed with a computed field for one device only, in which the field
+region is as long as the device.
+\item \emph{The short ballistic funnel.} The electrons are classical
+particles in a classical field, with five to seven modes in the neck,
+and they interact through the common field only. Short-range
+electron-electron scattering, whose mean free path at $300$~K is about
+$100\nm$, a fifth of the device, is represented only by the run with a
+momentum-relaxing mean free path of that length, which is an indication
+and not a bound. The contacts are equipotential strips that do not dope
+the graphene; the two that reflect are the extremes of angular
+selection, and which of them a metal edge resembles is not known to us.
+The rough edge follows Eq.~\eqref{eq:rough}, which has not been tested
+against a measurement on graphene, and reading a focusing ratio as the
+head-on specularity is our interpretation. The gas loses no energy to the
+lattice. Most points of the edge scans, and those of the contact scan
+at a transparency of $0.75$ and with collimating contacts, are single
+runs; rectified currents below about $0.05\ \mu$A are not resolved, and three
+results are reported without an explanation: the reversal of the strip's
+current near the plasma resonance at $3\THz$, the rise of the funnel's
+current above the square law at $0.2$~V, on which the efficiency figure
+rests, and the reversed current of the funnel with half-diffuse or very
+rough walls.
+\end{enumerate}
+
+The coupling is idealised throughout. The antenna is a resistance, the
+matched array of ballistic funnels was not modelled, the fluid models use
+a local gate capacitance and ideal contacts except where stated, the
+noise is Johnson noise only, and no model contains the electron heating
+behind the photothermoelectric response that contributes to measured
+graphene detectors. No model of the crossover between the ballistic and
+the fluid limit is offered: the two terahertz models describe the same
+gate and similar densities, $1.6\times10^{12}$ and $10^{12}\percm$, in
+opposite limits of the electron-electron scattering rate, and a real
+device at room temperature lies between them.
