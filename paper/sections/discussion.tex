@@ -14,8 +14,9 @@ Reynolds number is capped by the Fermi velocity at values where the valve
 gives three per cent at most, and the gate adds an asymmetry that is the
 same for a straight strip. At terahertz frequencies the valve is long compared
 with the plasmon wavelength and its resistance is one to two orders of
-magnitude from an antenna, and neither a wider channel, shorter leads
-nor a matched antenna brings its shape above $0.02\AW$. The one electronic Tesla valve with a large
+magnitude from an antenna; neither a wider channel nor shorter leads
+brings its shape above $0.02\AW$, and a matched antenna does not bring
+its efficiency at the drift limit above $4\times10^{-5}$. The one electronic Tesla valve with a large
 diodicity~\cite{sarypov2026electron} works in another material, above a
 threshold current, in a regime that is not the steady laminar flow of this
 paper.
@@ -29,17 +30,18 @@ while the connection of one contact to the gate
 produces a per cent at $43$~mV in any channel. At terahertz frequencies
 tying the
 drain to the gate and driving the source produces $0.05$ to $0.26\AW$ in the
-$1\um$ funnel ($0.05$ to $0.18\AW$ with a viscosity that does not fall
+funnel with a $1\um$ neck ($0.05$ to $0.18\AW$ with a viscosity that does not fall
 with frequency), and a plain channel with the same leads, antenna and
 terminations gives a response of the same order. What the shape adds
 depends on how far the plasmon travels. With leads of $12\um$ the
-symmetric drive that leaves only the shape produces a third of the DS
+shape-only drive produces a third of the DS
 current at $100$~K and $2$ to $4\%$ of it at $300$~K between $0.3$ and
-$1\THz$, where the leads are seven decay lengths long. With leads of
+$1\THz$, where the device is seven decay lengths long. With leads of
 $1\um$ at $300$~K it produces $4$ to $54\%$, $0.005$ to $0.08\AW$
 against $0.10$ to $0.18\AW$ (Table~\ref{tab:leads}), and a plain strip of
 that length with the same terminations gives $0.07$ to $0.19\AW$. The
-shape also gives a comparable response in the $175\nm$ funnel at
+shape also gives a comparable response in the gated funnel with a $175\nm$
+neck at
 $100$~K, from about $0.9\THz$ up and at its taper resonance. At large
 signal the shape-only response falls below its square law at $0.3\THz$
 where that of the terminations rises above it. The split at $100$~K
@@ -54,10 +56,10 @@ L\lesssim0.4\,\frac{\vF}{f} .
 \label{eq:criterion}
 \end{equation}
 This is the half-response point of Fig.~\ref{fig:length}(b), for a field
-spread over the device; with the field computed the $0.55\um$ funnel is at
-half response at $0.5\,\vF/L$. At $1\THz$ the criterion gives $0.4\um$.
-The $6\um$ funnel on which the dc asymmetry of geometric diodes is best
-documented is fifteen times too long, and its response at $1\THz$ exists
+spread over the device; with the field computed the funnel $0.55\um$
+long is at half response at $0.5\,\vF/L$. At $1\THz$ the criterion gives $0.4\um$.
+Device D, the $6\um$ funnel on which the dc asymmetry of geometric
+diodes is best documented, is fifteen times too long, and its response at $1\THz$ exists
 only if the potential drop is confined to the neck. The static field
 computed for it is so confined
 (Sec.~\ref{sec:dc}), but its response at $1\THz$ with a computed field was
@@ -79,17 +81,17 @@ present device. A uniform field is a common assumption of simulations of
 geometric diodes; self-consistent electrostatics was already known to
 roughly halve the static asymmetry~\cite{truccolo2024comprehensive}, and
 here it reduces a static asymmetry of $1.56$ to $1.05$ and the terahertz
-response six- to sevenfold. Four further conditions follow from
-Sec.~\ref{sec:pic}. The mean free path is the least of them: from no
-scattering to $100\nm$ the response per absorbed watt changes from $0.13$
-to $0.11\AW$ under the distant gate. The edges are the least known. With
+response five- to sevenfold. Three further conditions follow from
+Sec.~\ref{sec:pic}, and the mean free path is not one of them: from no
+scattering to $100\nm$ the response per absorbed watt changes only from
+$0.13$ to $0.11\AW$ under the distant gate. The edges are the least known. With
 the angle dependence of a rough edge, Eq.~\eqref{eq:rough}, the response
 is halved at a head-on specularity of $0.5$ and zero near $0.2$, and a
 still rougher edge gives a reversed current of a quarter to two fifths of
 the specular magnitude; the values measured for etched
 edges, from near zero to
 $0.8$~\cite{taychatanapat2013electrically,masubuchi2012boundary,barnard2017absorptive,berdyugin2020minibands},
-lie on both sides of those marks. The contacts are the third, and
+lie on both sides of those marks. The contacts come next, and
 their resistance is the wrong measure of them. Contacts that reflect
 three quarters of the arriving electrons at every angle, at
 $340\ \Omega\um$ each, leave $0.12\AW$ per absorbed watt under the far
@@ -109,11 +111,11 @@ with a distant gate, with edges in the upper half of the range
 measured for etched edges and with contacts that absorb electrons
 arriving obliquely. The other is the fluid funnel with leads of a
 micrometre, a quarter of the plasmon decay length, where the shape gives up to
-$0.08\AW$ and the terminations of the same device, or of a strip,
-$0.10$ to $0.18\AW$. At its best the ballistic shape term
+$0.08\AW$, the terminations of the same device $0.10$ to $0.18\AW$ and
+those of a strip $0.07$ to $0.19\AW$. At its best the ballistic shape term
 is comparable with the circuit term of the plasmonic
-element at room temperature, $0.12$ against $0.05$ to $0.18\AW$ by the
-length of the leads. The
+element at room temperature, $0.12$ against $0.05$ to $0.18\AW$
+depending on the length of the leads. The
 two figures are normalised differently: the first is per watt absorbed by
 a matched array of nineteen devices, the second per available watt for
 one device that absorbs nearly all of it.
@@ -123,19 +125,19 @@ one device that absorbs nearly all of it.
 $0.1$~V; $D$: asymmetry of the voltage in steady flow; $\RI$: current
 responsivity into a $75\ \Omega$ source; $R_{\mathrm{abs}}$: per absorbed
 watt, Eq.~\eqref{eq:rabs} for the imposed fields and
-Eq.~\eqref{eq:computed} for the computed one. ``Shape only'' is the symmetric termination; DS
+Eq.~\eqref{eq:computed} for the computed one. ``Shape only'' is the shape-only drive; DS
 has the drain tied to the gate.}
 \label{tab:verdict}
 \begin{ruledtabular}
 \begin{tabular}{L{0.15\textwidth}L{0.31\textwidth}L{0.24\textwidth}L{0.23\textwidth}}
 Regime & Funnel & Classical Tesla valve & What limits it \\
 \hline
-Ballistic, dc & uniform field: $A=1.6$ to $1.9$ clean, $1.1$ to $1.6$ at $\lambda=700\nm$, by length; drop at the neck: $1.4$ to $1.5$ and $0.9$ to $1.2$; field computed: $1.02$ (device D), $1.05$ (G3) & $A=0.89$ to $1.08$; $0.89$ in the clean limit, otherwise no systematic sign & reciprocity; needs the bias landscape \\
+Ballistic, dc & uniform field: $A=1.6$ to $1.9$ clean, $1.1$ to $1.6$ at $\lambda=700\nm$, depending on length; drop at the neck: $1.4$ to $1.5$ and $0.9$ to $1.2$; field computed: $1.02$ (device D), $1.05$ (G3) & $A=0.89$ to $1.08$; $0.89$ in the clean limit, otherwise no systematic sign & reciprocity; needs the bias landscape \\
 Viscous, dc, no gate & $|D-1|\leq10^{-2}$ within the drift limit & $10^{-3}$ to $3\times10^{-2}$ within the drift limit ($1\um$ valve) & drift speed below $0.3\,\vF$ caps $\Rey$ \\
 Viscous, dc, gated & contacts exchanged: $<10^{-3}$; polarity reversed: $0.48\,V/U_{0}$ & the same polarity term; exchange $<10^{-3}$ & the polarity term is the gate, in any channel \\
 Plasmonic, shape only & up to $0.10\AW$ at $100$~K and $2.3$~mA/W at $300$~K ($1\um$ with $12\um$ leads, to $1\THz$); up to $0.08\AW$ at $300$~K with $1\um$ leads; $0.21\AW$ at the taper resonance ($175\nm$) & $175\nm$ valve: below $8\times10^{-4}\AW$ below $0.3\THz$, $0.018\AW$ at resonance; $1\um$ valve: below $9\times10^{-4}\AW$ at $300$~K, $0.021\AW$ at most at $100$~K & plasmon damping and the length of the leads; viscosity at $100$~K; falls below its square law at large signal \\
 Plasmonic, DS & $0.05$ to $0.26\AW$ ($1\um$, to $1\THz$; to $0.18\AW$ with a constant viscosity); $0.10$ to $0.18\AW$ at $300$~K with $1\um$ leads; $\eta=10^{-5}$ to $7\times10^{-5}$ at a drift of $0.3\,\vF$ at the reference point and up to $1.2\times10^{-4}$ under thin gates in the time domain, $0.09\%$ at $0.95\,\vF$, on $75\ \Omega$ & $0.004$ to $0.09\AW$ at $6$ to $11$~k$\Omega$ ($175\nm$); $0.009$ to $0.09\AW$ at $0.8$ to $2.9$~k$\Omega$ ($1\um$) & $r^{2}$; the drift limit; contacts; contact condition, temperature and viscosity of the gas \\
-Ballistic, $1\THz$, $6\um$, imposed field & $\RI=0.05\AW$ (uniform field); $0.2$ to $0.45\AW$ (drop at neck) & not computed & length, $fL/\vF=6$, if the field is spread over the device; not computed with the field computed \\
+Ballistic, $1\THz$, $6\um$, imposed field & $\RI=0.05\pm0.04\AW$, consistent with zero (uniform field); $0.2$ to $0.45\AW$ (drop at neck) & not computed & length, $fL/\vF=6$, if the field is spread over the device; not computed with the field computed \\
 Ballistic, $1\THz$, $0.55\um$, imposed field & $R_{\mathrm{abs}}=0.7\AW$, either profile; $0.14$ to $0.42\AW$ with half-diffuse edges or $\lambda=100\nm$ & not computed & the field is not computed \\
 Ballistic, $1\THz$, $0.55\um$, computed field & $R_{\mathrm{abs}}=0.12\AW$ with specular edges; $0.11\AW$ at $\lambda=100\nm$; rough edges: half at a head-on specularity of $0.5$, zero near $0.2$, $-0.03$ to $-0.05\AW$ at $0.05$; contacts of transparency $0.25$: $0.07$ to $0.12\AW$; collimating contacts: $0.03\AW$ or less in magnitude; $\RI=0.012$ to $0.026\AW$ & not computed & contact drops; edges; angular selection at the contacts; under a $30\nm$ gate the circuit term is larger at $1\THz$; $\eta\sim10^{-4}$ at $0.2$~V \\
 \end{tabular}
@@ -146,7 +148,7 @@ Ballistic, $1\THz$, $0.55\um$, computed field & $R_{\mathrm{abs}}=0.12\AW$ with 
 \includegraphics[width=\textwidth]{\figpath/fig8_synthesis.pdf}
 \caption{Synthesis. (a) Current responsivity against frequency for every
 mechanism: the plasmonic $1\um$ funnel with the Dyakonov-Shur termination
-and with the symmetric drive that isolates the shape, the Tesla valve, the
+and with the shape-only drive, the Tesla valve, the
 $6\um$ ballistic funnel with a uniform field and with the potential drop
 confined to the neck, all into a $75\ \Omega$ source, and the $0.55\um$
 ballistic funnel with the field computed (gate at $300\nm$, shape-only
@@ -159,7 +161,8 @@ Noise-equivalent power of the simulated elements, which is Johnson
 limited and assumes ideal coupling, against measured graphene terahertz
 detectors (Table~\ref{tab:detectors}); the ballistic array is that of
 Sec.~\ref{sec:pic}. The $100$~K curves of the plasmonic funnel end at
-$1\THz$, above which they are not converged with the mesh.}
+$0.91\THz$, the last frequency of the sweep below $1\THz$; above $1\THz$
+they are not converged with the mesh.}
 \label{fig:synthesis}
 \end{figure*}
 
@@ -179,8 +182,8 @@ rectifiers of encapsulated graphene have been reported at
 $34\pWrtHz$ below $0.7\THz$~\cite{auton2017terahertz}. The
 Johnson-limited $100\pWrtHz$ of the DS-terminated $1\um$ funnel at $300$~K,
 or $250$ to $270\pWrtHz$ with $300\ \Omega\um$ contacts between $0.3$ and
-$1\THz$, is therefore where the best
-measured devices already are, and its voltage responsivity of $30$~V/W is
+$1\THz$, is therefore in the range of the best
+measured devices, and its voltage responsivity of $30$~V/W is
 within their range of $1$ to $100$~V/W: the comparison supports the model rather than
 promising an improvement. The matched array of $0.55\um$ ballistic funnels
 is at $130\pWrtHz$ at $1\THz$ and room temperature, again where the best
@@ -286,14 +289,18 @@ harvesting regime for a graphene rectenna.
 
 A designer who wants a graphene terahertz detector from these shapes
 should therefore read the results as follows. In a gated device of a
-micrometre or more, use the funnel as a matched horn, not as a diode.
+micrometre or more, do not expect the funnel to act as a diode: at room
+temperature a plain strip with the same terminations does as well. A
+taper earns its place there only as a matched horn at its resonance,
+which we find at $100$~K (Sec.~\ref{sec:small}).
 Terminate the
 channel asymmetrically, since that is where the rectification comes from,
 put the drift limit at the expected power by choice of density and
 gate distance, and spend the fabrication effort on the contacts, because a
 resistive drain contact removes the asymmetry it is supposed to serve. If
-the device is to rectify by its shape, make it short, by
-Eq.~\eqref{eq:criterion}: half a micrometre for $1\THz$, leads included.
+the device is to rectify by its shape, make it short: $0.4$ to
+$0.5\um$ for $1\THz$, leads included [Eq.~\eqref{eq:criterion} and the
+half-response point with the computed field].
 Establish the specularity of the edges of the process before the
 mobility, since a mean free path
 of $100\nm$ costs a seventh to a quarter of the response while an rms edge roughness
@@ -309,11 +316,12 @@ loops.
 
 \subsection{Limitations}
 
-There is no experiment here, and the solvers are validated against
-analytic limits only. Most idealisations favour the device. That is
+There is no experiment here: the solvers are validated against
+analytic limits and published benchmarks, not against a measurement on
+these devices. Most idealisations favour the device. That is
 the safe direction for the negative results, on the Tesla valve and on the
 conversion efficiency, and the unsafe one for the positive result on the
-short ballistic funnel, which computing the field reduced six- to
+short ballistic funnel, which computing the field reduced five- to
 sevenfold and which remains an upper estimate. The following could change
 a conclusion.
 
@@ -370,8 +378,9 @@ would give a uniform channel $1.3$ to $1.9$ times our response
 (Sec.~\ref{sec:model-plasmonic}). The large-signal runs are on the
 coarser mesh, and the friction and the viscous term of
 Eq.~\eqref{eq:exact} keep their low-speed form.
-\item \emph{The leads.} The lead length was varied for the $1\um$ funnel
-at the reference point only. The $100$~K sweeps with shorter leads, in
+\item \emph{The leads.} The lead length was varied systematically for
+the $1\um$ funnel at the reference point only; the $175\nm$ funnel and
+the $1\um$ valve were run with one shorter lead. The $100$~K sweeps with shorter leads, in
 which a plain channel gives a larger DS response than any funnel and one
 of the opposite sign, were not checked against the mesh and are not
 explained.

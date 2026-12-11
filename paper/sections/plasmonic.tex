@@ -16,7 +16,8 @@ and Shur at every frequency (Appendix~\ref{app:perturbation}). With the
 viscosity of the $100$~K set the Dirac gas gives $0.43$ to $0.51$ of the
 classical response from $10\GHz$ to $1\THz$.
 
-Figure~\ref{fig:small}(b) shows the $1\um$ funnel, whose dc resistance
+Figure~\ref{fig:small}(b) shows the $1\um$ funnel with its $12\um$
+leads, whose dc resistance
 $\Rdc$ is $172\ \Omega$ at $100$~K and $582\ \Omega$ at $300$~K. With the
 DS termination it absorbs $87$ to $100\%$ of the available power of a
 $75\ \Omega$ source above $0.1\THz$ at either temperature, and its
@@ -25,7 +26,7 @@ between $0.3$ and $1\THz$) and $0.053$ to $0.066\AW$ at $300$~K, without
 resonant structure from $10\GHz$ to $1\THz$. Above $1\THz$ the $100$~K
 response is not converged with the mesh (Supplemental Material) and is
 not shown; at $300$~K it falls slowly, to $0.044\AW$ at $3\THz$. With the
-symmetric termination, which isolates the shape, the response at $100$~K
+shape-only drive the response at $100$~K
 is $6\times10^{-4}$ to $0.02\AW$ below $100\GHz$ and rises to $0.06$ to
 $0.10\AW$ between $0.2$ and $1\THz$ as the taper becomes comparable to the
 plasmon wavelength. At $300$~K, where friction and viscosity damp the
@@ -37,7 +38,8 @@ $300$~K. These are ratios of currents; in efficiency a third is a ninth.
 
 The split at $300$~K is decided by the leads. The $1\um$ funnel has
 straight leads of $12\um$ on each side, and a plasmon travels $3.6\um$ in
-a momentum-relaxation time at $300$~K: with the symmetric drive the wave
+a momentum-relaxation time at $300$~K, which we call its decay length,
+$\ell=s_{0}\taumr$: with the shape-only drive the wave
 launched at each contact has all but died out where the taper begins. We
 repeated the sweeps with leads of $6$, $3$ and $1\um$ and nothing else
 changed (Table~\ref{tab:leads}). The DS response rises by a factor of
@@ -49,14 +51,14 @@ sweep of $39\%$. With leads of $3$ and $1\um$ the shape-only response
 changes sign inside the band, so that the share has deep minima; the
 device is then $2.4$ and $1.3$ decay lengths long and resonates even at
 $300$~K. The $175\nm$ funnel behaves in the same way: with leads of
-$1\um$ it gives $-0.05\AW$ by its shape against $0.10\AW$ with the DS
+$1\um$ in place of $6\um$ it gives $-0.05\AW$ by its shape against $0.10\AW$ with the DS
 termination at $1\THz$ and $300$~K. At $300$~K, then, the shape
 contributes a few per cent in a device several decay lengths long and
 something comparable to the terminations in one of about one decay
 length.
 
 The control is a plain channel with the width of the leads and the full
-length of the funnel, on the same antenna. With the symmetric termination
+length of the funnel, on the same antenna. With the shape-only drive
 it must give nothing, and it gives less than $3\times10^{-6}\AW$ up to
 $1\THz$ at either temperature. With the DS termination at $300$~K and
 leads of $12\um$ it gives $0.062$ to $0.066\AW$ between $0.3$ and
@@ -66,19 +68,23 @@ from what the terminations give. The same holds with leads of $6$ and
 $3\um$, where the funnel gives $0.73$ to $0.91$ of the channel of its own
 length; with leads of $1\um$ the two have different resonances and the
 funnel gives $0.8$ to $1.8$ of the channel. At no lead length does the
-DS-terminated funnel do systematically better than a strip. At $100$~K
+DS-terminated funnel do systematically better than a strip.
+
+At $100$~K
 the channel with $12\um$ leads gives $0.11$ to $0.19\AW$ between $0.1$
 and $1\THz$ and the funnel $1.1$ to $2.4$ times as much. At that
 temperature the decay length is $18\um$ and every one of these devices is
 a resonator, so that shortening the leads moves all the curves and tests
-nothing cleanly: the share of a third is that of the $12\um$ leads, and
+nothing cleanly: the ratio of a third is that of the $12\um$ leads, and
 with shorter ones it lies between $0.02$ and $5$ from one frequency to
 the next. With leads of $1\um$ the plain channel then gives $-0.05$ to
 $-2.0\AW$ between $0.1$ and $1\THz$, larger than the funnel's in magnitude
-at eight of ten frequencies and opposite in sign at eight (Supplemental
-Material). We have not checked these $100$~K sweeps against the mesh or
-examined the change of sign, and we take no number from them. The sign of
-the DS response of the reference devices follows the termination:
+at eight of ten frequencies and opposite in sign at eight (the ranges
+are in the Supplemental Material). We have not checked these $100$~K sweeps against the mesh or
+examined the change of sign, and we take no number from them.
+
+The sign of
+the DS response of the funnel and of the channel follows the termination:
 exchanging the roles of source and drain reverses it. That the shape of
 a channel modifies the response set by its boundary conditions, rather
 than replacing it, is in line with what is known for field-effect
@@ -167,8 +173,8 @@ of $u^{2}$ in the contact condition, so other choices can be read off
 these two. The coefficients $-\tfrac12$ and $-\tfrac14$ of
 Eq.~\eqref{eq:mom} hold at any temperature for a flow that exchanges no
 heat; for isothermal flow at the reference density they are $-0.34$ and
-$-0.17$ at $300$~K and $-0.47$ and $-0.24$ at $100$~K (Supplemental
-Material). With the cooling time of $2.5$~ps measured in encapsulated
+$-0.17$ at $300$~K and $-0.47$ and $-0.24$ at $100$~K (the formula is
+in the Supplemental Material). With the cooling time of $2.5$~ps measured in encapsulated
 graphene at room temperature~\cite{tielrooij2018out} the product of
 angular frequency and cooling time is $1.6$ at $0.1\THz$ and $16$ at
 $1\THz$, so the flow is nearer the first case, which is the one we use.
@@ -194,7 +200,8 @@ Sec.~\ref{sec:discussion}.
 \begin{table*}
 \caption{What the choices of the model do to the small-signal response
 of the $1\um$ funnel with $12\um$ leads between $0.1$ and $1\THz$.
-Factors multiply the values of the text. The runs with a fifth of the
+Entries without a unit are factors on the values of the text; a blank
+cell means that no value is given. The runs with a fifth of the
 viscosity at $100$~K are on a mesh of $40\nm$ and are less converged
 than the others. The uniform channel with an ideal source is more
 sensitive than the funnel: the second contact condition leaves between
@@ -230,7 +237,7 @@ gas with the parameters of the $300$~K set, for which no line is drawn.
 (b)--(d) Current
 responsivity into a $75\ \Omega$ antenna for the $1\um$ funnel, the $175\nm$
 funnel and the classical Tesla valve, with the drain tied to the gate
-(circuit asymmetry) and with the symmetric drive that isolates the shape.
+(circuit asymmetry) and with the shape-only drive.
 Open symbols mark a negative sign. The green band is $0.3$ to $1\THz$.
 Dotted, in (b): the two $100$~K curves with the viscosity held at its dc
 value, black for the circuit asymmetry and grey for the shape. In
@@ -278,7 +285,7 @@ $1\um$ funnel. The time-domain solver has a constant viscosity and was
 run on a mesh of $80\nm$ at the walls; with the viscosity held constant
 in both, the two solvers agree to the error of that mesh (Supplemental
 Material). Without the viscoelastic term the $300$~K efficiencies per
-watt are nearly those of Sec.~\ref{sec:small}, and those at $100$~K are
+watt are nearly those just given, and those at $100$~K are
 $1.1$, $1.0$ and $0.11$~W$^{-1}$ at $0.1$, $0.3$ and $1\THz$, where the
 small-signal solver gives $1.0$, $2.4$ and $2.4$~W$^{-1}$. Each curve is
 therefore compared with the square law of its own solver on its own
@@ -321,13 +328,13 @@ $\vF$ is not bracketed. The range above $0.3\,\vF$ is that of the ideal
 gas and not a prediction for a device: heating and the emission of
 optical phonons, which the model lacks, limit the drift of a real sample
 inside it. Returning the dc current through the antenna instead of a
-matched load costs the expected $15\%$ up to the drift limit and up to
+matched load costs the $15\%$ that the mismatch of that load implies up to the drift limit and up to
 $24\%$ above it.
 
 The shape-only response does not gain on that of the terminations at
-large signal. With the symmetric drive the funnel gives $0.19$~W$^{-1}$
+large signal. With the shape-only drive the funnel gives $0.19$~W$^{-1}$
 at $0.3\THz$ and $100$~K, a fifth of the efficiency of the DS term of the
-same device in the same solver; it is $7\%$ below its square law at the
+same device in the same solver, whose viscosity is constant; it is $7\%$ below its square law at the
 drift limit and falls to $0.77$ of it at $0.54\,\vF$ and $0.45$ at
 $0.79\,\vF$ [Fig.~\ref{fig:large}(b)], while the response of the
 terminations rises. The picture of a geometric diode that improves when
@@ -351,8 +358,8 @@ dotted lines are square laws with the coefficients given. (b)
 Efficiency relative to the square law of the same solver,
 Eq.~\eqref{eq:eta} with its small-signal $r$, normalised at the smallest
 amplitude, against the
-largest drift speed; the green curve is the shape-only response (symmetric
-drive) at $0.3\THz$, $100$~K. (c) Largest drift speed against the ac
+largest drift speed; the green curve is the shape-only response
+at $0.3\THz$, $100$~K. (c) Largest drift speed against the ac
 amplitude.}
 \label{fig:large}
 \end{figure*}
@@ -382,7 +389,10 @@ with $\eta/\Pav$ rising from $2.4$ to $24$ and $790$~W$^{-1}$ at $100$~K
 and $0.3\THz$. A thinner gate at the reference density does not lower it:
 the limit is at $17$, $37$ and $64\ \mu$W for $30$, $10$ and $5\nm$. The
 efficiency at the limit moves less than the limit
-[Fig.~\ref{fig:operating}(b)]. Over the
+[Fig.~\ref{fig:operating}(b)]. The values that follow are those of the
+small-signal square law; the next paragraph checks them in the time
+domain, which bears them out at $300$~K to within $30\%$ and not at
+$100$~K. Over the
 valid grid at $0.3\THz$ it is $4.0\times10^{-5}$ to
 $5.4\times10^{-4}$ at $100$~K and $0.6\times10^{-4}$ to $1.1\times10^{-4}$ at
 $300$~K, and with the same points at $0.1$ and $1\THz$ included it is
@@ -397,8 +407,8 @@ antenna in place of $75\ \Omega$ gives at
 best $5.6\times10^{-4}$ at $100$~K and $1.8\times10^{-4}$ at $300$~K. If the mobility rather
 than the scattering time is held constant as the density falls, the
 low-density gain in $\eta/\Pav$ shrinks by a factor of up to $8.5$ and the
-efficiency at the limit is $0.8\times10^{-4}$ to $2.7\times10^{-4}$ below
-the reference density. The design rule is
+efficiency at the limit is $0.8\times10^{-4}$ to $2.7\times10^{-4}$ at
+densities below the reference one. The design rule is
 therefore to put the drift limit at the available power; by the square
 law the element then converts
 at $10^{-5}$ to $5\times10^{-4}$, and nothing in $n_{0}$ or $d$ inside the
@@ -436,8 +446,9 @@ Fig.~\ref{fig:operating}(b), those under the thin gates, therefore stand
 on the viscoelastic form of the viscosity, which is an assumption
 (Table~\ref{tab:params}) and which no large-signal calculation here
 contains; the low-density points under the $30\nm$ gate, which reach
-$3\times10^{-4}$, were not examined in this way. At the seven points
-followed in time, with a viscosity that does not fall with frequency,
+$3\times10^{-4}$, were not examined in this way. At the reference point
+at both temperatures and at the five points of Table~\ref{tab:ladders},
+all followed in time with a viscosity that does not fall with frequency,
 the element converts at $10^{-5}$ to $1.2\times10^{-4}$ at the drift
 limit.
 

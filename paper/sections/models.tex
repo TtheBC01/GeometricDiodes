@@ -23,12 +23,21 @@ depend on the details of the valve, and a straight $175\nm$ channel between
 the same leads as a control. For the terahertz calculations each shape is
 also scaled so that its narrowest width is $1\um$, with $4\um$ contacts,
 which brings the device resistance from kilohms to the hundred-ohm range of
-an antenna [Fig.~\ref{fig:devices}(c)]; the scaled funnel has straight
-leads of $12\um$ on each side of its taper and is $27\um$ long. Four further funnels, from a
-half-scale copy of device D down to a $0.5\um$ device with the proportions
-of the diode measured at $28\THz$~\cite{zhu2013graphene}, are used for the
-length scaling of Sec.~\ref{sec:length} and listed in
-Table~\ref{tab:short}.
+an antenna [Fig.~\ref{fig:devices}(c)].
+
+The devices are named as follows. In the fluid models the leads are
+straight and long: the funnel with the $175\nm$ neck has leads of $6\um$
+on each side of its taper and is $13.6\um$ long, and the scaled funnel
+has leads of $12\um$ and is $27\um$ long. We call these two the $175\nm$
+funnel and the $1\um$ funnel, after their necks, and the valves likewise
+after their channels; ``leads of $1\um$'' and the like give the length of
+the straight leads where it is varied. The ballistic devices are named by
+their length from contact to contact. Device D is the $6\um$ funnel. Four
+further funnels, G1 to G4, from a half-scale copy of device D down to a
+$0.5\um$ device with the proportions of the diode measured at
+$28\THz$~\cite{zhu2013graphene}, are used for the length scaling of
+Sec.~\ref{sec:length}, where they are listed; G3, $0.55\um$ long with a
+$100\nm$ neck, is the one for which the field is computed.
 
 \subsection{Ballistic model}
 \label{sec:model-ballistic}
@@ -63,12 +72,12 @@ sagitta. Self-consistent electrostatics is known to roughly halve the
 asymmetry of such diodes relative to the uniform-field value and to
 reverse it for shallow tapers~\cite{truccolo2024comprehensive}; we return
 to the field distribution in Sec.~\ref{sec:ballistic}. The figure of merit is the asymmetry $A=I(+V)/|I(-V)|$; writing
-$I=G_{1}V+G_{2}V^{2}$, $A\simeq 1+2(G_{2}/G_{1})V$, and a cosine drive of
-amplitude $V_{a}$ rectifies $\Idc=G_{2}V_{a}^{2}/2$ if the response is
+$I=g_{1}V+g_{2}V^{2}$, $A\simeq 1+2(g_{2}/g_{1})V$, and a cosine drive of
+amplitude $V_{a}$ rectifies $\Idc=g_{2}V_{a}^{2}/2$ if the response is
 instantaneous. Carriers are electrons at a chemical potential
 $\EF=0.138$~eV and $300$~K. This is the Fermi energy of a density of
 $1.4\times10^{12}\percm$, which we estimate from the gate voltage and
-lever arm reported for that device~\cite{nguyen2021geometric}, an upper
+lever arm reported for device D~\cite{nguyen2021geometric}, an upper
 bound because the gate voltage of its neutrality point is not reported;
 at $300$~K the electron density at this chemical potential, which is the
 density of the simulated gas, is $1.56\times10^{12}\percm$. Holes give
@@ -93,7 +102,7 @@ every device studied, and we return to them in Secs.~\ref{sec:short} and
 \subsection{Ballistic model with a computed field}
 \label{sec:model-pic}
 
-For the $0.55\um$ funnel G3 of Table~\ref{tab:short}, and for device D
+For the $0.55\um$ funnel G3, and for device D
 at dc, the potential is computed instead of imposed, in a particle simulation of the kind applied to geometric diodes in
 Refs.~\cite{stearns2020high,stearns2021simulation}. The graphene sheet
 lies in a uniform dielectric of permittivity $3.8$ at a distance $d$ above
@@ -102,7 +111,7 @@ below, or $300\nm$, an oxide back gate that leaves a device of this size
 nearly ungated. The contacts are metal strips in the plane of the sheet,
 $200\nm$ long and as wide as the leads, held at potentials $V_{S}(t)$ and
 $V_{D}(t)$. All electrons of the device, about $3200$, are represented by
-$4$ to $8\times10^{6}$ sample particles that move together, with the
+$4$ to $8\times10^{6}$ sample particles that are advanced together in time, with the
 trajectories, wall reflection, scattering and equilibrium injection at the
 contacts of the model above. At every time step of $2.5$~fs their charge
 is assigned to a grid of $5\nm$ spacing and the potential energy
@@ -125,8 +134,8 @@ The currents at the source, the drain and the gate include the
 displacement current, so the admittance $Y_{1}$ at the drive frequency and
 the absorbed power $P_{\mathrm{abs}}=\langle V_{S}I_{S}+V_{D}I_{D}\rangle$
 are results of the calculation. With the gate present the terminations
-matter, as in the plasmonic model, and two are used: a drive that leaves
-only the shape, $V_{S}=-V_{D}=(V_{a}/2)\cos\omega t$, under which a
+matter, as in the plasmonic model, and two are used: the shape-only
+drive, $V_{S}=-V_{D}=(V_{a}/2)\cos\omega t$, under which a
 mirror-symmetric device gives no rectified current by symmetry, and the
 drain tied to the gate, $V_{S}=V_{a}\cos\omega t$ and $V_{D}=0$, under
 which a straight channel already rectifies.
@@ -234,7 +243,8 @@ At terahertz frequencies the fluid is compressible: a gate at distance $d$
 makes the local density follow the local electrochemical potential, and
 density waves propagate as plasmons. With the gradual-channel approximation
 and degenerate Dirac carriers the electrochemical potential is
-$\Phi(n)=e^{2}n/C_{g}+\hbar\vF\sqrt{\pi n}$, the hydrodynamic mass is
+$\Phi(n)=e^{2}n/C_{g}+\hbar\vF\sqrt{\pi n}$ with $C_{g}$ the gate
+capacitance per unit area, the hydrodynamic mass is
 $m^{*}(n)=\hbar\sqrt{\pi n}/\vF$~\cite{tomadin2013theory,svintsov2012hydrodynamic}, and because both
 depend on the density only the force per unit mass is the gradient of a
 single function $h(n)$ with $h'=\Phi'/m^{*}$. The model is
@@ -279,7 +289,9 @@ uniform density at rest, which is the order to which the small-signal
 response is computed. In one dimension the three
 inertial terms cancel, so that the degenerate Dirac gas has no convective
 term at
-this order~\cite{svintsov2013hydrodynamic}. Two other forms are in the
+this order~\cite{svintsov2013hydrodynamic}.
+
+Two other forms are in the
 literature. The form with
 $(\bm{u}\cdot\nabla)\bm{u}$ alone, which is that of a classical electron
 gas with the mass $m^{*}(n)$ and which Ref.~\cite{tomadin2013theory}
@@ -291,7 +303,7 @@ equation that keeps the third term of Eq.~\eqref{eq:mom} and not the
 fourth, which leaves half a convective term in one dimension and gives
 the uniform channel $1.3$ to $1.9$ times the voltage of
 Eq.~\eqref{eq:mom} between $0.1$ and $1\THz$
-(Appendix~\ref{app:perturbation}). We do not follow it: the general
+(its closed form is in Appendix~\ref{app:perturbation}). We do not follow it: the general
 equations of that reference reduce to Eq.~\eqref{eq:mom} once the pressure
 is evaluated at fixed density in the frame of the lattice, and the speeds
 $u_{0}/2\pm s_{0}$ of waves on a drifting
@@ -299,6 +311,7 @@ gas~\cite{svintsov2013hydrodynamic} require the cancellation. For an
 incompressible flow the third term vanishes and the fourth is a gradient
 that is absorbed in the pressure, so the viscous model of
 Eq.~\eqref{eq:ns} holds for the Dirac liquid as it stands.
+
 Equation~\eqref{eq:mom} is the expansion of the Euler equation of an
 ideal relativistic fluid with $\vF$ in place of the speed of
 light~\cite{landau1987fluid,tomadin2013theory}. For steady states and for
@@ -313,8 +326,9 @@ and the gas is taken at zero temperature.
 
 The antenna is a Thevenin source of amplitude $V_{a}$ and resistance $\Rant$
 connected to lumped ports: each contact is an equipotential whose voltage and
-current satisfy Kirchhoff's law with the external circuit. Two terminations
-are used throughout. In the \emph{symmetric} one the antenna drives the two
+current satisfy Kirchhoff's law with the external circuit. Two ways of
+connecting the antenna are used throughout. In the \emph{shape-only}
+drive the antenna drives the two
 contacts in antiphase through $\Rant/2$ each and the gate sits at the
 midpoint; the circuit is then mirror symmetric and any dc response is due to
 the shape of the channel. In the \emph{Dyakonov-Shur} (DS) termination the
@@ -340,7 +354,7 @@ tee that separates the dc load from the antenna. Both use Taylor-Hood
 elements on the meshes of the viscous model. The steady states of
 Eqs.~\eqref{eq:cont} and \eqref{eq:exact} under a dc current, used in
 Sec.~\ref{sec:gated}, are obtained with the same discretisation by Newton
-iteration. Every finite-amplitude and steady solution carries its largest
+iteration. Every finite-amplitude and steady solution is reported with its largest
 drift speed, and results above $0.3\,\vF$ are marked: there the ideal gas
 is still defined, but heating and the scattering by optical phonons,
 which the model does not contain, are not negligible in a real sample.
@@ -351,10 +365,13 @@ The emission of optical phonons by the drifting Fermi sea opens at
 $0.41\,\vF$ for the $100$~meV modes of hexagonal boron
 nitride~\cite{tielrooij2018out} at $10^{12}$~cm$^{-2}$, and at higher
 speeds for lower densities and for the phonons of graphene. With the
-measured cooling times~\cite{tielrooij2018out}, the electrons of the
+cooling time of $2.5$~ps measured at room
+temperature~\cite{tielrooij2018out}, the electrons of the
 reference device at the limit are $5\%$ hotter than the lattice on the
-average over the device at $300$~K, up to $30\%$ near the source
-contact, and $20$ to $28\%$ on the average at $100$~K. And the drift
+average over the device at $300$~K, and up to $30\%$ near the source
+contact. At $100$~K, for which we know of no measured cooling time, they
+are $5$ to $8\%$ hotter on the average with that time and $20$ to $28\%$
+if cooling is four times slower. And the drift
 velocity measured in encapsulated graphene at room temperature saturates
 at $0.6\,\vF$ at $8\times10^{11}$~cm$^{-2}$~\cite{yamoah2017high}, twice
 the limit. At $0.3\,\vF$ the effects that the model omits are thus of
@@ -365,7 +382,7 @@ The validation ladder has twenty-seven tests (Supplemental Material),
 among them the plasmon
 dispersion, the Dyakonov-Shur closed form and its counterpart for the
 Dirac gas [Fig.~\ref{fig:small}(a)],
-reciprocity of the symmetric termination, mesh and time-step convergence,
+reciprocity under the shape-only drive, mesh and time-step convergence,
 agreement of the two solvers at small amplitude,
 the speeds of waves on a drifting fluid, which are $u_{0}/2\pm s_{0}$ for
 the Dirac gas~\cite{svintsov2013hydrodynamic} against $u_{0}\pm s_{0}$ for

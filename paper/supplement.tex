@@ -1,6 +1,7 @@
 % Supplemental Material for "Shape versus circuit: graphene geometric
 % diodes and Tesla valves as terahertz rectifiers".
-% Draft 2026-11-22 (eleventh draft of the main text: checks of Stage H8, results/HYDRO_REFEREE.md; tenth draft 2026-11-21; seventh draft 2026-11-19: tests of the momentum equation of the Dirac gas, Stage H6).
+% Draft 2026-12-10 (thirteenth draft of the main text: the shape-only drive renamed, two headings reworded;
+% 2026-11-22, eleventh draft of the main text: checks of Stage H8, results/HYDRO_REFEREE.md; tenth draft 2026-11-21; seventh draft 2026-11-19: tests of the momentum equation of the Dirac gas, Stage H6).
 % Numbers from results/*.md and results/checks/.
 \documentclass[aps,prapplied,onecolumn,superscriptaddress,floatfix]{revtex4-2}
 \usepackage{graphicx}
@@ -385,14 +386,14 @@ P3 & position and width of the first plasmon resonance, with friction, viscosity
 P4 & photoresponse against the Dyakonov-Shur closed form~\cite{dyakonov1996detection} and an independent quadrature & errors $2\times10^{-7}$ to $2\times10^{-4}$ \\
 P5 & funnel, quasi-static rectified current: curvature of the steady solution against perturbation & $2.206\times10^{-2}$ against $2.210\times10^{-2}$ \\
 P6 & time domain against perturbation at small amplitude & ratios 0.9997 and 0.9994 \\
-P7 & symmetric termination: dc current of a symmetric constriction and of a channel relative to the funnel & $6\times10^{-7}$ and $10^{-8}$ against $8\times10^{-4}$ \\
+P7 & shape-only drive: dc current of a symmetric constriction and of a channel relative to the funnel & $6\times10^{-7}$ and $10^{-8}$ against $8\times10^{-4}$ \\
 P8 & mesh convergence of the response of the $175\nm$ funnel on wall meshes of 28, 20 and 14 nm & last change 1.8 \% and 1.1 \% at reduced frequency 1 and 3 \\
 P9 & units & plasma speed, gate overdrive, resistance and frequency units against hand values \\
 P10 & time-domain efficiency against the time-discrete perturbation law & ratios 1.0048 and 1.0063 \\
 P11 & dc load correction from a deliberately wrong bias seed & 1.0023 (short circuit), 1.0024 (open circuit) \\
 P12 & time step: 60 against 120 steps per period at $100$~K, amplitude $0.3$ of the voltage unit (drift $0.8\,v_{F}$) & efficiency ratio 0.979 \\
 P13 & power bookkeeping & absorbed power within 0.2 \% of the linear value \\
-P14 & P10 for the symmetric termination & ratio 0.996 \\
+P14 & P10 for the shape-only drive & ratio 0.996 \\
 P15 & contact resistance: $I_{\mathrm{sc}}(R_{\mathrm{dc}}+2R_{c})=V_{\mathrm{oc}}$; port relations; passivity & $3.5\times10^{-15}$; $4\times10^{-16}$; absorbed fraction 0.39 \\
 P16 & invariance under co-scaling of density, gate distance, width and scattering times at fixed nondimensional groups & nondimensional response identical to round-off \\
 P17 & units and equation of state at a second operating point & closed forms to $2\times10^{-16}$; response of the Dirac gas against its closed form, Eq.~(A5), to $9\times10^{-4}$ (0.50 of the classical response with each gas in its own voltage unit; 0.43 at equal amplitude in volts) \\
@@ -586,7 +587,7 @@ state, because the bias would require a drift speed above the Fermi
 velocity somewhere in the device; all of them are at $0.2$ or $0.3\,U_{0}$,
 and they are not used.
 
-\subsection*{Checks made after the eighth draft}
+\subsection*{Further checks of the fluid model}
 
 \emph{The viscosity and the two solvers.} The small-signal solver uses
 the viscoelastic viscosity and the time-domain solver a constant one.
@@ -683,7 +684,7 @@ $300$~K & $5\times10^{11}$ & 30 & 3.2 & $-0.264$ & 1.24, 1.31, 1.35 \\
 \end{ruledtabular}
 \end{table}
 
-\subsection*{Checks made after the tenth draft}
+\subsection*{Lead lengths, thin-gate ladders and the $1\um$ valve}
 
 \emph{The length of the leads.} The $1\um$ funnel of the main text has
 leads of $12\um$ on each side. The sweeps of Sec.~IV~A were repeated
@@ -712,7 +713,7 @@ repeated on another mesh.
 \begin{table}[ht]
 \caption{\label{tab:leadsfreq}The $1\um$ funnel at $300$~K with leads of
 four lengths on a $75\ \Omega$ antenna, $20\nm$ mesh: shape-only
-response (symmetric drive, mA/W, with its sign) and response with the DS
+response (shape-only drive, mA/W, with its sign) and response with the DS
 termination (A/W).}
 \begin{ruledtabular}
 \begin{tabular}{ccccccccc}
@@ -786,7 +787,7 @@ $300$~K & $5\times10^{11}$, 5 & 0.1 & 7.61 & & & 7.61 & 22.4 & 14.2 & 0.75 & 1.1
 \begin{table}[ht]
 \caption{\label{tab:valvemesh}Mesh sequence of the Tesla valve with a
 $1\um$ channel on a $75\ \Omega$ antenna: current responsivity with the
-symmetric drive (mA/W) and with the DS termination (A/W) for wall
+shape-only drive (mA/W) and with the DS termination (A/W) for wall
 spacings of $114$, $80$ and $57\nm$.}
 \begin{ruledtabular}
 \begin{tabular}{ccccccccc}
@@ -970,7 +971,7 @@ the $1\um$ funnel on a mesh of $80\nm$ at the walls ($18\,601$ nodes), 60 steps 
 $0.7$ of the voltage unit, each ladder ending at the last amplitude at
 which the drift speed stays below the Fermi velocity, except two that
 were stopped earlier: six amplitudes up to $0.3$ at $100$~K and
-$1\THz$ (drift $0.56\,v_{F}$) and five up to $0.2$ for the symmetric
+$1\THz$ (drift $0.56\,v_{F}$) and five up to $0.2$ for the shape-only
 drive at $1\THz$ ($0.26\,v_{F}$). The
 variants of Sec.~IV~A of the main text (contact condition, coefficients of
 the gas at finite temperature, plain channel) use the meshes of the

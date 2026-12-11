@@ -11,7 +11,7 @@ devices~\cite{nguyen2021geometric}, $700\nm$, the same model gives $1.09$,
 and $1.06$ with fully diffuse edges. The assumed field matters as much as
 the scattering. If the same bias is taken to drop over the taper and neck
 alone, with the leads cut to $250\nm$ (device G2 of
-Table~\ref{tab:short}), the asymmetry at $\lambda=700\nm$ is $1.55$ and
+Sec.~\ref{sec:length}), the asymmetry at $\lambda=700\nm$ is $1.55$ and
 the clean value $1.91$; if it drops over $500\nm$ centred on the neck of
 the full device it is $0.96$, the reverse sign. The experiment has its
 contacts at the ends of the $6\um$ shape and is a two-terminal
@@ -29,7 +29,7 @@ A=1.0174\pm0.0008
 at $0.1$~V [Fig.~\ref{fig:ballistic-dc}(a)], and $1.0172\pm0.0014$ with
 half the number of particles; its resistance is $0.93$~k$\Omega$, with a
 difference of $2.5\%$ between the two particle numbers that we have not
-traced. The potential is that of neither assumption
+traced. The potential is neither the uniform ramp nor the $500\nm$ drop
 (Fig.~\ref{fig:deviceD}). Of the bias, $55\%$ falls on the $500\nm$
 centred on the neck, where a uniform field puts $8\%$; the two leads take
 $9\%$ and $15\%$, the taper up to that region $15\%$, and $3\%$ falls at
@@ -104,7 +104,8 @@ devices in the imposed uniform field.}
 bias of $0.1$~V in units of the bias, for $\lambda=700\nm$, specular
 edges, ideal contacts and the gate at $300\nm$. (a) Map, with contours
 every $0.1$ drawn after smoothing over $45\nm$; the bars are the contact
-planes. (b) On the axis, against the two imposed profiles of the text.
+planes. (b) On the axis, against the two imposed profiles of the text,
+the uniform ramp and the $500\nm$ drop.
 The profile at the reversed bias differs from the one shown by less
 than $0.04$, and by $0.001$ away from the neck.}
 \label{fig:deviceD}
@@ -167,10 +168,11 @@ $1\um$: each factor of four in $\Da$ costs a factor two to three, and a
 slip length of $0.4\um$ instead of perfect slip a factor twenty. A
 Reynolds number of ten needs a viscosity of $0.02$~m$^{2}$/s or less,
 which belongs to room temperature, and with the momentum-relaxation time
-of that set $\Da$ is then $50$ in a $1\um$ channel: the curves of
-Fig.~\ref{fig:viscous}(b) at smaller damping are not reachable at that
+of that set $\Da$ is then $800$ for the $4\um$ leads of the scaled
+valve, or $50$ if it is formed with the $1\um$ channel: the curves of
+Fig.~\ref{fig:viscous}(b), at $\Da=8$ and $32$, are not reachable at that
 Reynolds number. Inside the
-admissible window the diodicity of the $1\um$ valve is $10^{-3}$ to
+admissible window $D-1$ of the $1\um$ valve is $10^{-3}$ to
 $3\times10^{-2}$ over these dampings and slip lengths, at a
 resistance of $0.3$ to $1.6$~k$\Omega$; the $175\nm$ valve costs $10$ to
 $86$~k$\Omega$ for less.
@@ -231,7 +233,8 @@ G(n_{s})-G(1)=\Gamma I\int_{0}^{L}\frac{dx}{W(x)},\qquad
 G'(n)=n\,h'(n),
 \label{eq:1d}
 \end{equation}
-in the units of Appendix~\ref{app:perturbation}, with $I$ the current and
+in the units of Appendix~\ref{app:perturbation}, with $\Gamma$ the
+friction in those units, $I$ the current and
 $n_{s}$ the density at the driven contact. The shape enters through the
 integral, which is the linear resistance, and through nothing else:
 exchanging the contacts gives no asymmetry at all, and reversing the
@@ -253,8 +256,8 @@ valve at its largest bias inside the limit); the terms of relative order
 $u^{2}/\vF^{2}$ in Eq.~\eqref{eq:exact}, which Eq.~\eqref{eq:1d} omits, and
 the mesh contribute to the difference in comparable amounts (Supplemental
 Material). Under exchange of the
-contacts the asymmetry is at most $3\times10^{-4}$ at any point of the main set of runs
-inside the drift limit. Where it is above the discretisation
+contacts the asymmetry is at most $3\times10^{-4}$ at any point
+inside the drift limit on the meshes used for these runs. Where it is above the discretisation
 floor it is the
 inertial term of the previous subsection, little changed by the gate
 [Fig.~\ref{fig:gated}(b)]: at nine of the ten
@@ -264,7 +267,7 @@ it in magnitude within a factor two, and the exception is the $1\um$ Tesla valve
 limit, where the gated value is ten times smaller. Beyond the limit the
 comparison loses its meaning: the terms of Eq.~\eqref{eq:exact} beyond
 second order grow, and a bias that would require a drift above $\vF$ has no
-steady state at all ($12$ of the $112$ points computed). At low bias the exchange asymmetry on the meshes of the main set of runs is
+steady state at all ($12$ of the $112$ points computed). At low bias the exchange asymmetry on those meshes is
 linear in the bias, which Eq.~\eqref{eq:1d} forbids. It is numerical: for
 the funnel its coefficient falls by a factor of sixteen as the wall mesh
 is refined from $28$ to $10\nm$, while the quadratic, inertial coefficient
@@ -273,7 +276,7 @@ Material]. We therefore report the low-bias
 shape term of a gated channel as a bound, $1.4\times10^{-5}$ at $14$~mV for
 the funnel and $4.5\times10^{-7}$ for the Tesla valve.
 
-Three things follow. A gated channel of any shape, a straight strip
+Three things follow. First, a gated channel of any shape, a straight strip
 included, shows an asymmetry of a per cent at some tens of millivolts when
 its polarity is reversed, and a measurement or a simulation that reverses
 the polarity will find it in a Tesla valve without the valve having
@@ -281,7 +284,7 @@ anything to do with it. The compressible simulation of
 Ref.~\cite{gungor2022modeling}, which gives a diodicity of $1.07$ for a
 graphene Tesla valve with a $10\nm$ channel at $50$~mV, is not reproduced
 here as an effect of the shape: at $43$~mV the exchange asymmetry of our
-valve is $10^{-5}$ on the mesh of the main runs and $10^{-6}$ on the finest
+valve is $10^{-5}$ on the mesh of those runs and $10^{-6}$ on the finest
 one, and the polarity term of Eq.~\eqref{eq:dpol} is
 $1.7\%$ at $50$~mV for any channel under our gate. Second, the circuit term does not explain the measurement of
 Ref.~\cite{geurs2020rectification}, which is a ratio of four-terminal
@@ -292,9 +295,10 @@ speed. In bilayer graphene, where the flow can be driven to the wave
 speed, a nozzle does show a polarity-dependent resistance of hydrodynamic
 origin~\cite{geurs2025supersonic}, which is outside the present model.
 
-The steady-flow asymmetries are also slow. The inertial one is established over the viscous
+The inertial asymmetry is also slow. It is established over the viscous
 and convective times of the channel, $10$ to $20$~ps at $1\um$, so the
-picture of this section applies below some tens of gigahertz. Above that
+picture of this section applies below some tens of gigahertz
+[Fig.~\ref{fig:devices}(d)]. Above that
 the response of a gated channel is carried by plasma waves, and the question
 has to be asked of the time-dependent form of the gated model.
 
@@ -311,7 +315,9 @@ incompressible model of Eq.~\eqref{eq:ns} at the same Reynolds number,
 damping, wall condition and mesh, for both parameter sets; filled: slip
 walls, open: no slip; the band is a factor two. (c) Refinement of the wall
 mesh for the $175\nm$ funnel and Tesla valve at $300$~K, at biases of
-$0.01\,U_{0}$ (filled symbols) and $0.03\,U_{0}$ (open symbols). Faint symbols in
+$0.01\,U_{0}$ (filled symbols) and $0.03\,U_{0}$ (open symbols); the dotted
+line has the slope of the square of the mesh spacing $h$, and the green
+line is the inertial term of the funnel at $0.03\,U_{0}$. Faint symbols in
 (a) and (b): drift speed above $0.3\,\vF$.}
 \label{fig:gated}
 \end{figure*}
