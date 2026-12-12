@@ -1,4 +1,4 @@
-# arXiv submission (prepared 2026-12-10)
+# arXiv submission (prepared 2026-12-10, author block added 2026-12-11)
 
 The package is built by `tools/arxiv_package.py` and is not kept in git
 (`paper/build/` is ignored). Rebuild it after any change to the paper:
@@ -87,12 +87,13 @@ Upload the archive at the "Add Files" step.
 
 ## For the author, before submitting
 
-1. Fill in the affiliation and contact in `paper/main.tex` (the author
-   block is marked) and rebuild the package.
-2. Merge the branch, tag the commit and make sure the repository named in
-   the acknowledgments is public.
-3. Check whether your arXiv account needs an endorsement for
+1. Check whether your arXiv account needs an endorsement for
    `cond-mat.mes-hall`.
-4. Read arXiv's current policy on the use of AI tools against the
+2. Read arXiv's current policy on the use of AI tools against the
    statement in the acknowledgments.
-5. Read the whole paper once.
+3. Read the whole paper once.
+
+Done on 2026-12-11: the author block (independent researcher, Palo Alto,
+with a contact address), the merge to `main`, and the check that the
+repository named in the acknowledgments is public. The repository has no
+licence file.
