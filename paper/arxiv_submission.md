@@ -13,7 +13,8 @@ Upload the archive at the "Add Files" step.
 - `main.tex` and the eight section files, with full-line comments
   removed, because arXiv makes the source public.
 - The 13 figure files that the paper includes, as PDF.
-- `main.bbl` and the three `.bib` files.
+- `main.bbl` and the three `.bib` files, the latter also with their
+  comment lines removed.
 - `anc/supplement.pdf`: the Supplemental Material (12 pages) as an
   ancillary file.
 
