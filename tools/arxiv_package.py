@@ -3,8 +3,8 @@
   paper/build/arxiv/                    the package as a directory
   paper/build/arxiv_submission.tar.gz   the same, for the "Add Files" step
 
-Contents: main.tex and the section files it inputs, with full-line comments removed (arXiv makes the source
-public); only the figure files that are included; main.bbl and the .bib files; the supplement as the
+Contents: main.tex and the section files it inputs, and the .bib files, all with full-line comments removed
+(arXiv makes the source public); only the figure files that are included; main.bbl; the supplement as the
 ancillary file anc/supplement.pdf. The package is then compiled in a scratch copy with tectonic and the page
 count compared with paper/main.pdf.
 
@@ -53,7 +53,11 @@ def main():
         figs |= set(re.findall(r"\\includegraphics(?:\[[^\]]*\])?\{\\figpath/([^}]+)\}", text))
     for f in sorted(figs): shutil.copy(os.path.join(PAPER, "figs", f), os.path.join(OUT, "figs", f))
     bibs = re.search(r"\\bibliography\{([^}]+)\}", strip_comments(main_tex)).group(1).split(",")
-    for b in bibs: shutil.copy(os.path.join(PAPER, b.strip() + ".bib"), OUT)
+    bib = {}
+    for b in bibs:                      # working notes between the records are comments too; blank runs closed up
+        name = b.strip() + ".bib"
+        bib[name] = re.sub(r"\n{3,}", "\n\n", strip_comments(open(os.path.join(PAPER, name)).read())).lstrip("\n")
+        open(os.path.join(OUT, name), "w").write(bib[name])
     shutil.copy(os.path.join(PAPER, "build", "main.bbl"), OUT)
     shutil.copy(os.path.join(PAPER, "build", "supplement.pdf"), os.path.join(OUT, "anc", "supplement.pdf"))
 
@@ -66,7 +70,10 @@ def main():
                 bad = sorted(set(re.findall(rb"[^\x00-\x7f]", data)))
                 if bad and f.endswith(".tex"): problems.append(f"{os.path.relpath(p, OUT)}: non-ASCII bytes {bad[:5]}")
             if f.endswith(".pdf") and (b"/JavaScript" in data or b"/JS " in data): problems.append(f"{os.path.relpath(p, OUT)}: contains JavaScript")
-    left = [l for n in tex for l in open(os.path.join(OUT, n)).read().splitlines() if l.lstrip().startswith("%")]
+    left = [l for n in list(tex) + list(bib) for l in open(os.path.join(OUT, n)).read().splitlines() if l.lstrip().startswith("%")]
+    for name, text in bib.items():      # the same records as in the source file
+        keys = lambda t: re.findall(r"^@\w+\{([^,\s]+),", t, re.M)
+        if keys(text) != keys(open(os.path.join(PAPER, name)).read()): problems.append(f"{name}: records differ from the source")
     if left: problems.append(f"{len(left)} comment lines left")
 
     # 4. compile a scratch copy of the package, as arXiv would from its root
