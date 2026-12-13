@@ -95,5 +95,8 @@ Upload the archive at the "Add Files" step.
 
 Done on 2026-12-11: the author block (independent researcher, Palo Alto,
 with a contact address), the merge to `main`, and the check that the
-repository named in the acknowledgments is public. The repository has no
-licence file.
+repository named in the acknowledgments is public.
+
+Done on 2026-12-12: the repository carries the MIT licence (`LICENSE` at
+its root). That licence is separate from the one chosen for the paper on
+arXiv's form.

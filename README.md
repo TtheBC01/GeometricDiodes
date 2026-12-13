@@ -456,3 +456,8 @@ and 12, Table S6 of the supplement).
     .venv/bin/python tools/contacts_results.py
     tools/pic_ext.sh P7 P7n                                              # Device D, 50 and 25 million particles; about 2.5 hours, 2 GB
     .venv/bin/python tools/deviced_results.py
+
+## Licence
+
+The code, scripts and data in this repository are released under the MIT
+licence; see [LICENSE](LICENSE).
